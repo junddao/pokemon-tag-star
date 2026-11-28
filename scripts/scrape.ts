@@ -6,6 +6,7 @@
  */
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { setTimeout as delay } from 'node:timers/promises';
 import { parsePlacePage, parseStagePage, parseTagDetail } from '../src/lib/parse-official.ts';
 import { parseBunjangSearch, summarizePrices } from '../src/lib/parse-prices.ts';
 import { reuseLocalImages } from '../src/lib/images.ts';
@@ -18,6 +19,8 @@ const IMAGE_DIR = path.join(ROOT, 'public', 'tags');
 const RUN_LOG = path.join(ROOT, 'data', 'scrape-runs.json');
 
 const BASE = 'https://pokemontagstar.co.kr';
+const OFFICIAL_WWW = 'https://www.pokemontagstar.co.kr';
+const REQUEST_TIMEOUT = 15_000;
 // 번개장터 검색. 2026-10 에 find_v2.json 이 사라져 웹앱이 쓰는 v8 로 옮겼다.
 // size 는 무시되고 한 번에 60건까지 준다. 태그 하나당 검색이라 그걸로 충분하다.
 const BUNJANG = 'https://api.bunjang.co.kr/api/search/v8/web/search';
@@ -33,13 +36,45 @@ const SKIP_IMAGES = args.has('--no-images');
 const notes: string[] = [];
 const startedAt = new Date().toISOString();
 
-async function get(url: string, init?: RequestInit): Promise<string> {
+async function request(url: string, init?: RequestInit): Promise<Response> {
   const res = await fetch(url, {
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT),
     ...init,
     headers: { 'User-Agent': UA, ...(init?.headers ?? {}) },
   });
   if (!res.ok) throw new Error(`${res.status} ${url}`);
-  return res.text();
+  return res;
+}
+
+/** 빈 페이지도 HTTP 200으로 올 수 있으므로 파싱과 검증까지 다시 시도한다. */
+async function getOfficialPage<T>(label: string, route: string, parse: (html: string) => T): Promise<T> {
+  const attempts = [
+    { base: BASE, wait: 0 },
+    { base: OFFICIAL_WWW, wait: 3_000 },
+    { base: BASE, wait: 10_000 },
+  ];
+  for (const [i, { base, wait }] of attempts.entries()) {
+    if (wait) await delay(wait);
+    try {
+      const response = await request(base + route);
+      const html = await response.text();
+      try {
+        return parse(html);
+      } catch (error) {
+        const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1].trim().replace(/\s+/g, ' ').slice(0, 100);
+        const contentType = response.headers.get('content-type') ?? '형식 미표시';
+        throw new Error(`${(error as Error).message} (HTTP ${response.status}, ${contentType}, 제목: ${title || '없음'})`, {
+          cause: error,
+        });
+      }
+    } catch (error) {
+      const message = `${label} ${i + 1}/${attempts.length} (${base}${route}): ${String(error)}`;
+      notes.push(message);
+      if (i === attempts.length - 1) throw new Error(message, { cause: error });
+      console.warn(message);
+    }
+  }
+  throw new Error(`${label} 수집 실패`);
 }
 
 /** 동시 요청 수를 묶어 상대 서버를 두드리지 않는다. */
@@ -57,14 +92,16 @@ async function mapLimit<T, R>(items: T[], limit: number, fn: (item: T, i: number
   return out;
 }
 
-async function collectTags(): Promise<Tag[]> {
+async function collectTags(previous: Tag[]): Promise<Tag[]> {
   const byNo = new Map<string, Tag>();
   for (const [cate, stage] of STAGE_CATEGORIES) {
-    const html = await get(`${BASE}/kr/sub/stage.php?cate=${cate}`);
-    const { stageLabel, tags } = parseStagePage(html);
-    if (!tags.some((tag) => tag.stage === stage && tag.rarity > 0)) {
-      throw new Error(`${stage}탄 태그 없음 (cate=${cate})`);
-    }
+    const isStageTag = (tag: Tag) => tag.stage === stage && tag.rarity > 0;
+    const previousCount = previous.filter(isStageTag).length;
+    const { stageLabel, tags } = await getOfficialPage(`${stage}탄 태그`, `/kr/sub/stage.php?cate=${cate}`, (html) => {
+      const page = parseStagePage(html);
+      guard(`${stage}탄 태그`, page.tags.filter(isStageTag).length, previousCount);
+      return page;
+    });
     notes.push(`stage cate=${cate} "${stageLabel}" → ${tags.length}개`);
     for (const tag of tags) {
       if (!byNo.has(tag.no)) byNo.set(tag.no, tag);
@@ -76,8 +113,8 @@ async function collectTags(): Promise<Tag[]> {
   // 상세 팝업에서 앞/뒷면을 채운다.
   await mapLimit(tags, 4, async (tag) => {
     try {
-      const html = await get(`${BASE}/kr/sub/stage_pop_view.php?idx=${tag.sourceIdx}`, { method: 'POST' });
-      const { front, back } = parseTagDetail(html);
+      const res = await request(`${BASE}/kr/sub/stage_pop_view.php?idx=${tag.sourceIdx}`, { method: 'POST' });
+      const { front, back } = parseTagDetail(await res.text());
       tag.images.front = front;
       tag.images.back = back;
     } catch {
@@ -94,9 +131,12 @@ function compareTags(a: Tag, b: Tag): number {
   return a.no.localeCompare(b.no);
 }
 
-async function collectPlaces(): Promise<Place[]> {
-  const html = await get(`${BASE}/kr/sub/place.php`);
-  const places = parsePlacePage(html);
+async function collectPlaces(previousCount: number): Promise<Place[]> {
+  const places = await getOfficialPage('설치장소', '/kr/sub/place.php', (html) => {
+    const parsed = parsePlacePage(html);
+    guard('설치장소', parsed.length, previousCount);
+    return parsed;
+  });
   notes.push(`place → ${places.length}곳`);
   return places;
 }
@@ -107,8 +147,8 @@ async function collectPrices(tags: Tag[]): Promise<PriceStat[]> {
     const q = encodeURIComponent(`포켓몬 태그스타 ${tag.name}`);
     const url = `${BUNJANG}?q=${q}&policyKey=${BUNJANG_POLICY}&size=60`;
     try {
-      const raw = await get(url, { headers: { Accept: 'application/json' } });
-      const listings = parseBunjangSearch(JSON.parse(raw));
+      const res = await request(url, { headers: { Accept: 'application/json' } });
+      const listings = parseBunjangSearch(await res.json());
       return summarizePrices(tag.no, listings, { name: tag.name, otherNames: allNames });
     } catch {
       notes.push(`시세 실패: ${tag.no} ${tag.name}`);
@@ -139,7 +179,10 @@ async function downloadImages(tags: Tag[]): Promise<void> {
       await fs.access(dest);
     } catch {
       try {
-        const res = await fetch(job.url, { headers: { 'User-Agent': UA } });
+        const res = await fetch(job.url, {
+          headers: { 'User-Agent': UA },
+          signal: AbortSignal.timeout(REQUEST_TIMEOUT),
+        });
         if (!res.ok) throw new Error(String(res.status));
         await fs.writeFile(dest, Buffer.from(await res.arrayBuffer()));
       } catch {
@@ -163,7 +206,7 @@ async function readJson<T>(file: string, fallback: T): Promise<T> {
  * 스냅샷 가드. 이게 없으면 공식 사이트 개편 하루 만에 도감이 빈 화면이 된다.
  */
 function guard(label: string, incoming: number, previous: number): void {
-  if (incoming === 0) throw new Error(`${label} 수집 0건 — 기존 데이터를 유지하고 중단한다`);
+  if (incoming === 0) throw new Error(`${label} 수집 0건`);
   if (previous > 0 && incoming < previous * 0.8) {
     throw new Error(`${label} 급감 (${previous} → ${incoming}) — 파서가 깨졌을 가능성이 높다`);
   }
@@ -176,9 +219,8 @@ async function main(): Promise<void> {
   const prevTags = await readJson<Tag[]>(path.join(PUBLIC_DATA, 'tags.json'), []);
   const prevPlaces = await readJson<Place[]>(path.join(PUBLIC_DATA, 'places.json'), []);
 
-  const [tags, places] = await Promise.all([collectTags(), collectPlaces()]);
+  const [tags, places] = await Promise.all([collectTags(prevTags), collectPlaces(prevPlaces.length)]);
   guard('태그', tags.length, prevTags.length);
-  guard('설치장소', places.length, prevPlaces.length);
 
   if (SKIP_IMAGES) reuseLocalImages(tags, prevTags);
   else await downloadImages(tags);
