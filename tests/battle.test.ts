@@ -26,10 +26,11 @@ const pick = (no: string): TagStats => {
 };
 
 describe('전투 수치 데이터', () => {
-  it('태그 143장을 모두 덮는다', () => {
+  it('도감의 모든 태그에 전투 수치가 있다', () => {
     const tags = JSON.parse(readFileSync(path.join(process.cwd(), 'public', 'data', 'tags.json'), 'utf8'));
-    expect(stats).toHaveLength(tags.length);
-    expect(new Set(stats.map((s) => s.no)).size).toBe(tags.length);
+    expect(stats.map(({ no, name }) => [no, name]).sort()).toEqual(
+      tags.map(({ no, name }: TagStats) => [no, name]).sort(),
+    );
   });
 
   it('수치가 사람이 읽을 수 있는 범위 안에 있다', () => {

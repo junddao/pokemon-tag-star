@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { bossOptions } from '../src/lib/boss-recommendations.ts';
+import { bossOptions, bossWeaknesses, recommendAgainstBoss } from '../src/lib/boss-recommendations.ts';
+import type { TagWithScore } from '../src/lib/data.ts';
+import { SPECIES_TYPES } from '../src/lib/pokemon-types.ts';
 import { rarityLabel } from '../src/lib/rarity.ts';
 import type { Rarity, Tag } from '../src/lib/types.ts';
 
@@ -30,5 +32,36 @@ describe('보스 목록', () => {
   it('★4 이하와 타입을 모르는 포켓몬은 뺀다', () => {
     const tags = [tag('2-3-001', '잠만보', 2, 4), tag('2-1-099', '없는포켓몬', 2, 6)];
     expect(bossOptions(tags, 2)).toEqual([]);
+  });
+});
+
+describe('3탄 보스 공략', () => {
+  it('지가르데의 얼음 4배 약점을 먼저 표시한다', () => {
+    expect(bossWeaknesses(SPECIES_TYPES['지가르데'])).toEqual([
+      { type: '얼음', multiplier: 4 }, { type: '드래곤', multiplier: 2 }, { type: '페어리', multiplier: 2 },
+    ]);
+  });
+
+  it('포켓몬 타입과 기술 타입이 다른 태그를 실제 기술로 추천하며 보유 태그를 우선한다', () => {
+    const tags: TagWithScore[] = [
+      tag('1-3-027', '드니꽁', 3, 3),
+      tag('1-3-028', '빠모트', 3, 3),
+      tag('1-3-009', '오롱털', 3, 6),
+      tag('1-3-061', '오롱털', 3, 4),
+    ].map((entry) => ({
+      ...entry, score: { no: entry.no, tp: 0, confidence: 'estimated', priceKrw: null, samples: 0 },
+    }));
+    const recommendations = recommendAgainstBoss(tags, '지가르데', { '1-3-009': 1 }, {
+      '1-3-027': '얼어붙은바람',
+      '1-3-028': '손바닥치기',
+      '1-3-009': '소울크래시',
+      '1-3-061': '기습',
+    });
+    expect(recommendations.map(({ tag: entry, attackType, multiplier, owned }) => [
+      entry.no, attackType, multiplier, owned,
+    ])).toEqual([
+      ['1-3-009', '페어리', 2, true],
+      ['1-3-027', '얼음', 4, false],
+    ]);
   });
 });

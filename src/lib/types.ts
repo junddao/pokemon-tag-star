@@ -5,7 +5,7 @@ export interface Tag {
   /** "1-2-001" 또는 레귤러의 "R-1-1" */
   no: string;
   name: string;
-  /** 탄 번호 (1탄, 2탄) */
+  /** 스타더스트 탄 번호 */
   stage: number;
   stageLabel: string;
   rarity: Rarity;

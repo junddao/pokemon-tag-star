@@ -22,7 +22,7 @@ const BASE = 'https://pokemontagstar.co.kr';
 // size 는 무시되고 한 번에 60건까지 준다. 태그 하나당 검색이라 그걸로 충분하다.
 const BUNJANG = 'https://api.bunjang.co.kr/api/search/v8/web/search';
 const BUNJANG_POLICY = 'pw.product.keyword';
-const STAGE_CATEGORIES = [1, 4];
+const STAGE_CATEGORIES = [[1, 1], [4, 2], [5, 3]] as const; // [공식 cate, 탄 번호]
 // HTTP 헤더는 Latin-1 만 담을 수 있으므로 ASCII 로만 적는다.
 const UA = 'pokestar-fansite/1.0 (non-commercial fan site; fetches once per day)';
 
@@ -59,11 +59,17 @@ async function mapLimit<T, R>(items: T[], limit: number, fn: (item: T, i: number
 
 async function collectTags(): Promise<Tag[]> {
   const byNo = new Map<string, Tag>();
-  for (const cate of STAGE_CATEGORIES) {
+  for (const [cate, stage] of STAGE_CATEGORIES) {
     const html = await get(`${BASE}/kr/sub/stage.php?cate=${cate}`);
     const { stageLabel, tags } = parseStagePage(html);
+    if (!tags.some((tag) => tag.stage === stage && tag.rarity > 0)) {
+      throw new Error(`${stage}탄 태그 없음 (cate=${cate})`);
+    }
     notes.push(`stage cate=${cate} "${stageLabel}" → ${tags.length}개`);
-    for (const t of tags) if (!byNo.has(t.no)) byNo.set(t.no, t);
+    for (const tag of tags) {
+      if (!byNo.has(tag.no)) byNo.set(tag.no, tag);
+      else if (tag.rarity > 0) throw new Error(`태그 번호 중복: ${tag.no}`);
+    }
   }
   const tags = [...byNo.values()];
 

@@ -60,7 +60,8 @@ export function resolveAttack(context: AttackContext): AttackOutcome {
     return { damage: 0, multiplier: 0, critical: false, verdict: 'none', fainted: false };
   }
 
-  const physical = move.category === 'physical';
+  const baseMove = attacker.stats.gimmick?.move === moveName ? moveOf(attacker.stats.move) : null;
+  const physical = (baseMove?.category ?? move.category) === 'physical';
   const attack = physical ? attacker.stats.atk : attacker.stats.spa;
   const guard = physical ? defender.stats.def : defender.stats.spd;
 

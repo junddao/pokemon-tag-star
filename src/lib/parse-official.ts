@@ -46,6 +46,12 @@ const TAG_ITEM = new RegExp(
   'g',
 );
 
+// 공식 목록의 오타. 태그 앞면에 인쇄된 번호를 사용한다.
+const PRINTED_TAG_NUMBERS: Readonly<Record<number, string>> = {
+  277: '1-3-009',
+  290: '1-3-013',
+};
+
 /** stage.php 한 페이지에서 태그 목록을 뽑는다. */
 export function parseStagePage(html: string): { stageLabel: string; tags: Tag[] } {
   const labelMatch = html.match(/<option value="\d+" selected>([^<]*)<\/option>/);
@@ -62,16 +68,18 @@ export function parseStagePage(html: string): { stageLabel: string; tags: Tag[] 
 
     TAG_ITEM.lastIndex = 0;
     for (const m of parts[i + 1].matchAll(TAG_ITEM)) {
-      const [, idx, thumb, no, name] = m;
-      if (!no.trim()) continue;
+      const [, idx, thumb, listedNo, name] = m;
+      const sourceIdx = Number(idx);
+      const no = PRINTED_TAG_NUMBERS[sourceIdx] ?? listedNo.trim();
+      if (!no) continue;
       tags.push({
-        no: no.trim(),
+        no,
         name: name.trim(),
-        stage: stageFromNo(no.trim()),
+        stage: stageFromNo(no),
         stageLabel,
         rarity,
         rarityLabel: rarityLabel(rarity),
-        sourceIdx: Number(idx),
+        sourceIdx,
         images: { thumb: absolute(thumb), front: null, back: null },
       });
     }

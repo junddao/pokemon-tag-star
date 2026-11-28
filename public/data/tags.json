@@ -2000,5 +2000,985 @@
       "front": "/tags/1-2-067-front.png",
       "back": "/tags/1-2-067-back.png"
     }
+  },
+  {
+    "no": "1-3-001",
+    "name": "루기아",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 285,
+    "images": {
+      "thumb": "/tags/1-3-001-thumb.png",
+      "front": "/tags/1-3-001-front.png",
+      "back": "/tags/1-3-001-back.png"
+    }
+  },
+  {
+    "no": "1-3-002",
+    "name": "칠색조",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 284,
+    "images": {
+      "thumb": "/tags/1-3-002-thumb.png",
+      "front": "/tags/1-3-002-front.png",
+      "back": "/tags/1-3-002-back.png"
+    }
+  },
+  {
+    "no": "1-3-003",
+    "name": "솔가레오",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 283,
+    "images": {
+      "thumb": "/tags/1-3-003-thumb.png",
+      "front": "/tags/1-3-003-front.png",
+      "back": "/tags/1-3-003-back.png"
+    }
+  },
+  {
+    "no": "1-3-004",
+    "name": "루나아라",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 282,
+    "images": {
+      "thumb": "/tags/1-3-004-thumb.png",
+      "front": "/tags/1-3-004-front.png",
+      "back": "/tags/1-3-004-back.png"
+    }
+  },
+  {
+    "no": "1-3-005",
+    "name": "개굴닌자",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 281,
+    "images": {
+      "thumb": "/tags/1-3-005-thumb.png",
+      "front": "/tags/1-3-005-front.png",
+      "back": "/tags/1-3-005-back.png"
+    }
+  },
+  {
+    "no": "1-3-006",
+    "name": "제라오라",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 280,
+    "images": {
+      "thumb": "/tags/1-3-006-thumb.png",
+      "front": "/tags/1-3-006-front.png",
+      "back": "/tags/1-3-006-back.png"
+    }
+  },
+  {
+    "no": "1-3-007",
+    "name": "무한다이노",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 279,
+    "images": {
+      "thumb": "/tags/1-3-007-thumb.png",
+      "front": "/tags/1-3-007-front.png",
+      "back": "/tags/1-3-007-back.png"
+    }
+  },
+  {
+    "no": "1-3-008",
+    "name": "케르디오",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 278,
+    "images": {
+      "thumb": "/tags/1-3-008-thumb.png",
+      "front": "/tags/1-3-008-front.png",
+      "back": "/tags/1-3-008-back.png"
+    }
+  },
+  {
+    "no": "1-3-009",
+    "name": "오롱털",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 277,
+    "images": {
+      "thumb": "/tags/1-3-009-thumb.png",
+      "front": "/tags/1-3-009-front.png",
+      "back": "/tags/1-3-009-back.png"
+    }
+  },
+  {
+    "no": "1-3-010",
+    "name": "지가르데",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 6,
+    "rarityLabel": "슈퍼스타 ★6",
+    "sourceIdx": 276,
+    "images": {
+      "thumb": "/tags/1-3-010-thumb.png",
+      "front": "/tags/1-3-010-front.png",
+      "back": "/tags/1-3-010-back.png"
+    }
+  },
+  {
+    "no": "1-3-011",
+    "name": "나무킹",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 288,
+    "images": {
+      "thumb": "/tags/1-3-011-thumb.png",
+      "front": "/tags/1-3-011-front.png",
+      "back": "/tags/1-3-011-back.png"
+    }
+  },
+  {
+    "no": "1-3-012",
+    "name": "번치코",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 289,
+    "images": {
+      "thumb": "/tags/1-3-012-thumb.png",
+      "front": "/tags/1-3-012-front.png",
+      "back": "/tags/1-3-012-back.png"
+    }
+  },
+  {
+    "no": "1-3-013",
+    "name": "대짱이",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 290,
+    "images": {
+      "thumb": "/tags/1-3-013-thumb.png",
+      "front": "/tags/1-3-013-front.png",
+      "back": "/tags/1-3-013-back.png"
+    }
+  },
+  {
+    "no": "1-3-014",
+    "name": "샹델라",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 291,
+    "images": {
+      "thumb": "/tags/1-3-014-thumb.png",
+      "front": "/tags/1-3-014-front.png",
+      "back": "/tags/1-3-014-back.png"
+    }
+  },
+  {
+    "no": "1-3-015",
+    "name": "오롱털",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 292,
+    "images": {
+      "thumb": "/tags/1-3-015-thumb.png",
+      "front": "/tags/1-3-015-front.png",
+      "back": "/tags/1-3-015-back.png"
+    }
+  },
+  {
+    "no": "1-3-016",
+    "name": "니드퀸",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 293,
+    "images": {
+      "thumb": "/tags/1-3-016-thumb.png",
+      "front": "/tags/1-3-016-front.png",
+      "back": "/tags/1-3-016-back.png"
+    }
+  },
+  {
+    "no": "1-3-017",
+    "name": "피죤투",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 294,
+    "images": {
+      "thumb": "/tags/1-3-017-thumb.png",
+      "front": "/tags/1-3-017-front.png",
+      "back": "/tags/1-3-017-back.png"
+    }
+  },
+  {
+    "no": "1-3-018",
+    "name": "석탄산",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 295,
+    "images": {
+      "thumb": "/tags/1-3-018-thumb.png",
+      "front": "/tags/1-3-018-front.png",
+      "back": "/tags/1-3-018-back.png"
+    }
+  },
+  {
+    "no": "1-3-019",
+    "name": "피카츄",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 296,
+    "images": {
+      "thumb": "/tags/1-3-019-thumb.png",
+      "front": "/tags/1-3-019-front.png",
+      "back": "/tags/1-3-019-back.png"
+    }
+  },
+  {
+    "no": "1-3-020",
+    "name": "후딘",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 297,
+    "images": {
+      "thumb": "/tags/1-3-020-thumb.png",
+      "front": "/tags/1-3-020-front.png",
+      "back": "/tags/1-3-020-back.png"
+    }
+  },
+  {
+    "no": "1-3-021",
+    "name": "레지락",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 298,
+    "images": {
+      "thumb": "/tags/1-3-021-thumb.png",
+      "front": "/tags/1-3-021-front.png",
+      "back": "/tags/1-3-021-back.png"
+    }
+  },
+  {
+    "no": "1-3-022",
+    "name": "레지아이스",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 299,
+    "images": {
+      "thumb": "/tags/1-3-022-thumb.png",
+      "front": "/tags/1-3-022-front.png",
+      "back": "/tags/1-3-022-back.png"
+    }
+  },
+  {
+    "no": "1-3-023",
+    "name": "레지스틸",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 300,
+    "images": {
+      "thumb": "/tags/1-3-023-thumb.png",
+      "front": "/tags/1-3-023-front.png",
+      "back": "/tags/1-3-023-back.png"
+    }
+  },
+  {
+    "no": "1-3-024",
+    "name": "위대한엄니",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 301,
+    "images": {
+      "thumb": "/tags/1-3-024-thumb.png",
+      "front": "/tags/1-3-024-front.png",
+      "back": "/tags/1-3-024-back.png"
+    }
+  },
+  {
+    "no": "1-3-025",
+    "name": "액스라이즈",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 5,
+    "rarityLabel": "스타 ★5",
+    "sourceIdx": 302,
+    "images": {
+      "thumb": "/tags/1-3-025-thumb.png",
+      "front": "/tags/1-3-025-front.png",
+      "back": "/tags/1-3-025-back.png"
+    }
+  },
+  {
+    "no": "1-3-026",
+    "name": "카디나르마",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 303,
+    "images": {
+      "thumb": "/tags/1-3-026-thumb.png",
+      "front": "/tags/1-3-026-front.png",
+      "back": "/tags/1-3-026-back.png"
+    }
+  },
+  {
+    "no": "1-3-031",
+    "name": "나무킹",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 304,
+    "images": {
+      "thumb": "/tags/1-3-031-thumb.png",
+      "front": "/tags/1-3-031-front.png",
+      "back": "/tags/1-3-031-back.png"
+    }
+  },
+  {
+    "no": "1-3-034",
+    "name": "번치코",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 305,
+    "images": {
+      "thumb": "/tags/1-3-034-thumb.png",
+      "front": "/tags/1-3-034-front.png",
+      "back": "/tags/1-3-034-back.png"
+    }
+  },
+  {
+    "no": "1-3-037",
+    "name": "대짱이",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 306,
+    "images": {
+      "thumb": "/tags/1-3-037-thumb.png",
+      "front": "/tags/1-3-037-front.png",
+      "back": "/tags/1-3-037-back.png"
+    }
+  },
+  {
+    "no": "1-3-040",
+    "name": "마그마번",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 307,
+    "images": {
+      "thumb": "/tags/1-3-040-thumb.png",
+      "front": "/tags/1-3-040-front.png",
+      "back": "/tags/1-3-040-back.png"
+    }
+  },
+  {
+    "no": "1-3-042",
+    "name": "가라르 또도가스",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 308,
+    "images": {
+      "thumb": "/tags/1-3-042-thumb.png",
+      "front": "/tags/1-3-042-front.png",
+      "back": "/tags/1-3-042-back.png"
+    }
+  },
+  {
+    "no": "1-3-045",
+    "name": "메타그로스",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 309,
+    "images": {
+      "thumb": "/tags/1-3-045-thumb.png",
+      "front": "/tags/1-3-045-front.png",
+      "back": "/tags/1-3-045-back.png"
+    }
+  },
+  {
+    "no": "1-3-048",
+    "name": "렌트라",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 310,
+    "images": {
+      "thumb": "/tags/1-3-048-thumb.png",
+      "front": "/tags/1-3-048-front.png",
+      "back": "/tags/1-3-048-back.png"
+    }
+  },
+  {
+    "no": "1-3-051",
+    "name": "이올브",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 311,
+    "images": {
+      "thumb": "/tags/1-3-051-thumb.png",
+      "front": "/tags/1-3-051-front.png",
+      "back": "/tags/1-3-051-back.png"
+    }
+  },
+  {
+    "no": "1-3-053",
+    "name": "사다이사",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 312,
+    "images": {
+      "thumb": "/tags/1-3-053-thumb.png",
+      "front": "/tags/1-3-053-front.png",
+      "back": "/tags/1-3-053-back.png"
+    }
+  },
+  {
+    "no": "1-3-056",
+    "name": "석탄산",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 313,
+    "images": {
+      "thumb": "/tags/1-3-056-thumb.png",
+      "front": "/tags/1-3-056-front.png",
+      "back": "/tags/1-3-056-back.png"
+    }
+  },
+  {
+    "no": "1-3-058",
+    "name": "만마드",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 314,
+    "images": {
+      "thumb": "/tags/1-3-058-thumb.png",
+      "front": "/tags/1-3-058-front.png",
+      "back": "/tags/1-3-058-back.png"
+    }
+  },
+  {
+    "no": "1-3-061",
+    "name": "오롱털",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 315,
+    "images": {
+      "thumb": "/tags/1-3-061-thumb.png",
+      "front": "/tags/1-3-061-front.png",
+      "back": "/tags/1-3-061-back.png"
+    }
+  },
+  {
+    "no": "1-3-062",
+    "name": "폭거북스",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 316,
+    "images": {
+      "thumb": "/tags/1-3-062-thumb.png",
+      "front": "/tags/1-3-062-front.png",
+      "back": "/tags/1-3-062-back.png"
+    }
+  },
+  {
+    "no": "1-3-064",
+    "name": "폭슬라이",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 317,
+    "images": {
+      "thumb": "/tags/1-3-064-thumb.png",
+      "front": "/tags/1-3-064-front.png",
+      "back": "/tags/1-3-064-back.png"
+    }
+  },
+  {
+    "no": "1-3-067",
+    "name": "야느와르몽",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 318,
+    "images": {
+      "thumb": "/tags/1-3-067-thumb.png",
+      "front": "/tags/1-3-067-front.png",
+      "back": "/tags/1-3-067-back.png"
+    }
+  },
+  {
+    "no": "1-3-070",
+    "name": "액스라이즈",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 4,
+    "rarityLabel": "★4",
+    "sourceIdx": 319,
+    "images": {
+      "thumb": "/tags/1-3-070-thumb.png",
+      "front": "/tags/1-3-070-front.png",
+      "back": "/tags/1-3-070-back.png"
+    }
+  },
+  {
+    "no": "1-3-027",
+    "name": "드니꽁",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 320,
+    "images": {
+      "thumb": "/tags/1-3-027-thumb.png",
+      "front": "/tags/1-3-027-front.png",
+      "back": "/tags/1-3-027-back.png"
+    }
+  },
+  {
+    "no": "1-3-028",
+    "name": "빠모트",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 321,
+    "images": {
+      "thumb": "/tags/1-3-028-thumb.png",
+      "front": "/tags/1-3-028-front.png",
+      "back": "/tags/1-3-028-back.png"
+    }
+  },
+  {
+    "no": "1-3-030",
+    "name": "나무돌이",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 322,
+    "images": {
+      "thumb": "/tags/1-3-030-thumb.png",
+      "front": "/tags/1-3-030-front.png",
+      "back": "/tags/1-3-030-back.png"
+    }
+  },
+  {
+    "no": "1-3-033",
+    "name": "영치코",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 323,
+    "images": {
+      "thumb": "/tags/1-3-033-thumb.png",
+      "front": "/tags/1-3-033-front.png",
+      "back": "/tags/1-3-033-back.png"
+    }
+  },
+  {
+    "no": "1-3-036",
+    "name": "늪짱이",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 324,
+    "images": {
+      "thumb": "/tags/1-3-036-thumb.png",
+      "front": "/tags/1-3-036-front.png",
+      "back": "/tags/1-3-036-back.png"
+    }
+  },
+  {
+    "no": "1-3-039",
+    "name": "마그마",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 325,
+    "images": {
+      "thumb": "/tags/1-3-039-thumb.png",
+      "front": "/tags/1-3-039-front.png",
+      "back": "/tags/1-3-039-back.png"
+    }
+  },
+  {
+    "no": "1-3-044",
+    "name": "메탕구",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 326,
+    "images": {
+      "thumb": "/tags/1-3-044-thumb.png",
+      "front": "/tags/1-3-044-front.png",
+      "back": "/tags/1-3-044-back.png"
+    }
+  },
+  {
+    "no": "1-3-047",
+    "name": "럭시오",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 327,
+    "images": {
+      "thumb": "/tags/1-3-047-thumb.png",
+      "front": "/tags/1-3-047-front.png",
+      "back": "/tags/1-3-047-back.png"
+    }
+  },
+  {
+    "no": "1-3-050",
+    "name": "레돔벌레",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 328,
+    "images": {
+      "thumb": "/tags/1-3-050-thumb.png",
+      "front": "/tags/1-3-050-front.png",
+      "back": "/tags/1-3-050-back.png"
+    }
+  },
+  {
+    "no": "1-3-055",
+    "name": "탄차곤",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 329,
+    "images": {
+      "thumb": "/tags/1-3-055-thumb.png",
+      "front": "/tags/1-3-055-front.png",
+      "back": "/tags/1-3-055-back.png"
+    }
+  },
+  {
+    "no": "1-3-057",
+    "name": "머드나기",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 330,
+    "images": {
+      "thumb": "/tags/1-3-057-thumb.png",
+      "front": "/tags/1-3-057-front.png",
+      "back": "/tags/1-3-057-back.png"
+    }
+  },
+  {
+    "no": "1-3-060",
+    "name": "쏘겨모",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 331,
+    "images": {
+      "thumb": "/tags/1-3-060-thumb.png",
+      "front": "/tags/1-3-060-front.png",
+      "back": "/tags/1-3-060-back.png"
+    }
+  },
+  {
+    "no": "1-3-066",
+    "name": "미라몽",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 332,
+    "images": {
+      "thumb": "/tags/1-3-066-thumb.png",
+      "front": "/tags/1-3-066-front.png",
+      "back": "/tags/1-3-066-back.png"
+    }
+  },
+  {
+    "no": "1-3-069",
+    "name": "액슨도",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 3,
+    "rarityLabel": "★3",
+    "sourceIdx": 333,
+    "images": {
+      "thumb": "/tags/1-3-069-thumb.png",
+      "front": "/tags/1-3-069-front.png",
+      "back": "/tags/1-3-069-back.png"
+    }
+  },
+  {
+    "no": "1-3-029",
+    "name": "나무지기",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 334,
+    "images": {
+      "thumb": "/tags/1-3-029-thumb.png",
+      "front": "/tags/1-3-029-front.png",
+      "back": "/tags/1-3-029-back.png"
+    }
+  },
+  {
+    "no": "1-3-032",
+    "name": "아차모",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 335,
+    "images": {
+      "thumb": "/tags/1-3-032-thumb.png",
+      "front": "/tags/1-3-032-front.png",
+      "back": "/tags/1-3-032-back.png"
+    }
+  },
+  {
+    "no": "1-3-035",
+    "name": "물짱이",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 336,
+    "images": {
+      "thumb": "/tags/1-3-035-thumb.png",
+      "front": "/tags/1-3-035-front.png",
+      "back": "/tags/1-3-035-back.png"
+    }
+  },
+  {
+    "no": "1-3-038",
+    "name": "마그비",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 337,
+    "images": {
+      "thumb": "/tags/1-3-038-thumb.png",
+      "front": "/tags/1-3-038-front.png",
+      "back": "/tags/1-3-038-back.png"
+    }
+  },
+  {
+    "no": "1-3-041",
+    "name": "또가스",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 338,
+    "images": {
+      "thumb": "/tags/1-3-041-thumb.png",
+      "front": "/tags/1-3-041-front.png",
+      "back": "/tags/1-3-041-back.png"
+    }
+  },
+  {
+    "no": "1-3-043",
+    "name": "메탕",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 339,
+    "images": {
+      "thumb": "/tags/1-3-043-thumb.png",
+      "front": "/tags/1-3-043-front.png",
+      "back": "/tags/1-3-043-back.png"
+    }
+  },
+  {
+    "no": "1-3-046",
+    "name": "꼬링크",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 340,
+    "images": {
+      "thumb": "/tags/1-3-046-thumb.png",
+      "front": "/tags/1-3-046-front.png",
+      "back": "/tags/1-3-046-back.png"
+    }
+  },
+  {
+    "no": "1-3-049",
+    "name": "두루지벌레",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 341,
+    "images": {
+      "thumb": "/tags/1-3-049-thumb.png",
+      "front": "/tags/1-3-049-front.png",
+      "back": "/tags/1-3-049-back.png"
+    }
+  },
+  {
+    "no": "1-3-052",
+    "name": "모래뱀",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 342,
+    "images": {
+      "thumb": "/tags/1-3-052-thumb.png",
+      "front": "/tags/1-3-052-front.png",
+      "back": "/tags/1-3-052-back.png"
+    }
+  },
+  {
+    "no": "1-3-054",
+    "name": "탄동",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 343,
+    "images": {
+      "thumb": "/tags/1-3-054-thumb.png",
+      "front": "/tags/1-3-054-front.png",
+      "back": "/tags/1-3-054-back.png"
+    }
+  },
+  {
+    "no": "1-3-059",
+    "name": "메롱꿍",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 344,
+    "images": {
+      "thumb": "/tags/1-3-059-thumb.png",
+      "front": "/tags/1-3-059-front.png",
+      "back": "/tags/1-3-059-back.png"
+    }
+  },
+  {
+    "no": "1-3-063",
+    "name": "훔처우",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 345,
+    "images": {
+      "thumb": "/tags/1-3-063-thumb.png",
+      "front": "/tags/1-3-063-front.png",
+      "back": "/tags/1-3-063-back.png"
+    }
+  },
+  {
+    "no": "1-3-065",
+    "name": "해골몽",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 346,
+    "images": {
+      "thumb": "/tags/1-3-065-thumb.png",
+      "front": "/tags/1-3-065-front.png",
+      "back": "/tags/1-3-065-back.png"
+    }
+  },
+  {
+    "no": "1-3-068",
+    "name": "터검니",
+    "stage": 3,
+    "stageLabel": "스타태그 스타더스트 3탄",
+    "rarity": 2,
+    "rarityLabel": "★2",
+    "sourceIdx": 347,
+    "images": {
+      "thumb": "/tags/1-3-068-thumb.png",
+      "front": "/tags/1-3-068-front.png",
+      "back": "/tags/1-3-068-back.png"
+    }
   }
 ]

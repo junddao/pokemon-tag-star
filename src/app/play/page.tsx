@@ -12,7 +12,7 @@ export default function PlayPage() {
   const tags = getTagsWithScores();
   const stats = getStats();
 
-  // 보스는 ★5·★6·레귤러 53마리, 좌우에 서는 잡몹은 ★4 이하다.
+  // 보스는 ★5·★6·레귤러, 좌우에 서는 포켓몬은 ★4 이하다.
   const rarity = new Map(tags.map((tag) => [tag.no, tag.rarity]));
   const isBoss = (no: string) => {
     const value = rarity.get(no) ?? 0;
@@ -39,7 +39,8 @@ export default function PlayPage() {
 
       <p className="text-xs leading-relaxed text-violet-200/45">
         데미지 공식과 다이맥스 배율은 실물 플레이 관측치를 바탕으로 한 추정이라 실제 기계와
-        정확히 같지는 않아요. 공격 룰렛의 숫자 구성은 태그에 인쇄돼 있지 않아 에너지값으로 추정했어요.
+        정확히 같지는 않아요. 공격 룰렛의 숫자 구성은 에너지값으로 추정했어요.
+        태그태그에서는 대표 포켓몬의 기본 기술을 사용해요.
       </p>
     </div>
   );

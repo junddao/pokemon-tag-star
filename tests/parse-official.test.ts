@@ -37,6 +37,21 @@ describe('stage.php 파서', () => {
     expect(tags.find((t) => t.no === '1-1-001')?.name).toBe('뮤츠');
   });
 
+  it('3탄 공식 목록에서 잘못 표시된 번호는 실물 태그 번호로 읽는다', () => {
+    const item = (idx: number, no: string, name: string) =>
+      `<a href="/stage_pop.php?idx=${idx}"><img src="/tag.png" alt=""><h4 class="tag-list-tit">${no}</h4><p class="tag-list-txt">${name}</p></a>`;
+    const { tags } = parseStagePage(`
+      <p class="cm-border-txt">슈퍼스타태그 (★6)</p>
+      ${item(277, '1-3-000', '오롱털')}
+      <p class="cm-border-txt">스타태그 (★5)</p>
+      ${item(289, '1-3-012', '번치코')}
+      ${item(290, '1-3-012', '대짱이')}
+    `);
+    expect(tags.map(({ no, stage }) => [no, stage])).toEqual([
+      ['1-3-009', 3], ['1-3-012', 3], ['1-3-013', 3],
+    ]);
+  });
+
   it('태그 필드를 정확히 채운다', () => {
     const { tags } = parseStagePage(fixture('stage-cate4.html'));
     const kyogre = tags.find((t) => t.no === '1-2-001')!;

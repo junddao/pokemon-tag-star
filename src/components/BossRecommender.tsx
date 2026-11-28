@@ -5,20 +5,32 @@ import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import type { TagWithScore } from '@/lib/data';
 import Segmented from './Segmented';
-import { bossOptions, recommendAgainstBoss, topThree, type Recommendation } from '@/lib/boss-recommendations';
+import { bossOptions, bossWeaknesses, recommendAgainstBoss, topThree, type Recommendation } from '@/lib/boss-recommendations';
+import { moveOf } from '@/lib/battle/moves';
 import { SPECIES_TYPES } from '@/lib/pokemon-types';
 import { useOwned } from '@/lib/store';
 
-export default function BossRecommender({ tags, stages }: { tags: TagWithScore[]; stages: number[] }) {
+export default function BossRecommender({ tags, stages, movesByTag }: {
+  tags: TagWithScore[];
+  stages: number[];
+  movesByTag: Record<string, string>;
+}) {
   const [stage, setStage] = useState<number | 'all'>(stages[stages.length - 1] ?? 'all');
   const [picked, setPicked] = useState('');
   const bosses = useMemo(() => bossOptions(tags, stage), [tags, stage]);
   // 탄을 바꾸면 고른 보스가 목록에서 사라질 수 있다. 상태를 되돌리는 대신 매번 유효한 값을 고른다.
-  const bossName = bosses.some((boss) => boss.name === picked) ? picked : (bosses[0]?.name ?? '');
+  const boss = bosses.find((option) => option.name === picked) ?? bosses[0];
+  const bossName = boss?.name ?? '';
   const { owned } = useOwned();
-  const recommendations = useMemo(() => recommendAgainstBoss(tags, bossName, owned), [tags, bossName, owned]);
+  const recommendations = useMemo(
+    () => recommendAgainstBoss(tags, bossName, owned, movesByTag),
+    [tags, bossName, owned, movesByTag],
+  );
   const top = useMemo(() => topThree(recommendations), [recommendations]);
   const bossTypes = SPECIES_TYPES[bossName] ?? [];
+  const weaknesses = bossWeaknesses(bossTypes);
+  const bossMove = boss ? movesByTag[boss.no] : '';
+  const bossMoveType = moveOf(bossMove)?.type;
   const ownedCount = top.filter((item) => item.owned).length;
 
   return (
@@ -43,7 +55,28 @@ export default function BossRecommender({ tags, stages }: { tags: TagWithScore[]
         >
           {bosses.map((boss) => <option key={boss.no} value={boss.name}>{boss.name} · {boss.rarityLabel}</option>)}
         </select>
-        <p className="mt-3 text-xs text-violet-200/65">{bossName} 타입: <strong className="text-violet-100">{bossTypes.join(' / ')}</strong></p>
+        {boss && (
+          <dl className="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-xs text-violet-200/65">
+            <div>
+              <dt>보스 타입</dt>
+              <dd className="mt-1 font-bold text-violet-100">{bossTypes.join(' / ')}</dd>
+            </div>
+            {bossMoveType && (
+              <div>
+                <dt>보스 기본 기술</dt>
+                <dd className="mt-1 font-bold text-violet-100">{bossMove} · {bossMoveType}</dd>
+              </div>
+            )}
+            <div>
+              <dt>약점</dt>
+              <dd className="mt-1 flex flex-wrap gap-x-3 gap-y-1 font-bold text-violet-100">
+                {weaknesses.map(({ type, multiplier }) => (
+                  <span key={type} className={multiplier === 4 ? 'text-amber-200' : undefined}>{type} {multiplier}배</span>
+                ))}
+              </dd>
+            </div>
+          </dl>
+        )}
       </section>
 
       <section>
@@ -57,7 +90,7 @@ export default function BossRecommender({ tags, stages }: { tags: TagWithScore[]
           </div>
         ) : <p className="rounded-2xl border border-white/10 p-6 text-sm text-violet-200/60">추천 가능한 태그가 없어요.</p>}
         <p className="mt-3 text-xs leading-relaxed text-violet-200/50">
-          내 보유 태그를 먼저 추천하고, 부족한 자리는 다른 태그로 채워요. 타입 상성만 계산했으며 태그의 기술 타입·전투력은 반영하지 않았어요.
+          내 보유 태그를 먼저 추천하고, 부족한 자리는 다른 태그로 채워요. 상성은 태그의 기본 기술과 보스의 기본 타입을 기준으로 계산해요.
         </p>
       </section>
 
@@ -84,7 +117,7 @@ function RecommendationCard({ item, rank }: { item: Recommendation; rank: number
           {item.owned && <span className="rounded-full bg-emerald-300/15 px-2 py-0.5 text-[11px] font-bold text-emerald-200">★ 보유 중</span>}
         </div>
         <p className="font-bold">{item.tag.name} <span className="font-mono text-xs font-normal text-violet-200/50">{item.tag.no}</span></p>
-        <p className="text-xs text-violet-200/70">{item.attackType} 타입 · 상성 {item.multiplier}배</p>
+        <p className="text-xs text-violet-200/70">{item.move} · {item.attackType} · {item.multiplier}배</p>
       </div>
     </Link>
   );
@@ -98,7 +131,7 @@ function RecommendationRow({ item }: { item: Recommendation }) {
       </div>
       <div className="min-w-0 flex-1">
         <p className="truncate text-sm font-bold">{item.tag.name} <span className="font-mono text-[10px] font-normal text-violet-200/45">{item.tag.no}</span></p>
-        <p className="text-xs text-violet-200/60">{item.attackType} · 상성 {item.multiplier}배</p>
+        <p className="text-xs text-violet-200/60">{item.move} · {item.attackType} · {item.multiplier}배</p>
       </div>
       {item.owned && <span className="shrink-0 text-xs font-bold text-emerald-200">★ 보유</span>}
     </Link>
