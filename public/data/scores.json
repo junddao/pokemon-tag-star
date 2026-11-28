@@ -39,7 +39,7 @@
     "tp": 25,
     "confidence": "market",
     "priceKrw": 10000,
-    "samples": 8
+    "samples": 7
   },
   {
     "no": "1-1-007",
@@ -130,7 +130,7 @@
     "tp": 12.5,
     "confidence": "market",
     "priceKrw": 5000,
-    "samples": 45
+    "samples": 42
   },
   {
     "no": "1-1-020",
@@ -172,7 +172,7 @@
     "tp": 40,
     "confidence": "market",
     "priceKrw": 16000,
-    "samples": 6
+    "samples": 8
   },
   {
     "no": "1-1-034",
@@ -508,7 +508,7 @@
     "tp": 3,
     "confidence": "market",
     "priceKrw": 1200,
-    "samples": 11
+    "samples": 9
   },
   {
     "no": "1-2-001",
@@ -526,38 +526,38 @@
   },
   {
     "no": "1-2-003",
-    "tp": 135,
+    "tp": 117.5,
     "confidence": "market",
-    "priceKrw": 54000,
-    "samples": 3
+    "priceKrw": 47000,
+    "samples": 4
   },
   {
     "no": "1-2-004",
     "tp": 12.5,
     "confidence": "market",
     "priceKrw": 5000,
-    "samples": 40
+    "samples": 42
   },
   {
     "no": "1-2-005",
     "tp": 15,
     "confidence": "market",
     "priceKrw": 6000,
-    "samples": 11
+    "samples": 9
   },
   {
     "no": "1-2-006",
     "tp": 25,
     "confidence": "market",
     "priceKrw": 10000,
-    "samples": 5
+    "samples": 6
   },
   {
     "no": "1-2-007",
-    "tp": 62.5,
+    "tp": 43.8,
     "confidence": "market",
-    "priceKrw": 25000,
-    "samples": 3
+    "priceKrw": 17500,
+    "samples": 4
   },
   {
     "no": "1-2-008",
@@ -568,10 +568,10 @@
   },
   {
     "no": "1-2-009",
-    "tp": 67.5,
+    "tp": 58.8,
     "confidence": "market",
-    "priceKrw": 27000,
-    "samples": 5
+    "priceKrw": 23500,
+    "samples": 6
   },
   {
     "no": "1-2-010",
@@ -655,7 +655,7 @@
     "tp": 25,
     "confidence": "market",
     "priceKrw": 10000,
-    "samples": 8
+    "samples": 7
   },
   {
     "no": "1-2-022",
@@ -802,7 +802,7 @@
     "tp": 0.7,
     "confidence": "estimated",
     "priceKrw": null,
-    "samples": 3
+    "samples": 4
   },
   {
     "no": "1-2-033",

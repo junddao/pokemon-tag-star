@@ -5,7 +5,7 @@
     "samples": 3,
     "min": 35000,
     "max": 172000,
-    "observedAt": "2026-11-27T03:35:42.599Z"
+    "observedAt": "2026-11-28T03:11:57.150Z"
   },
   {
     "no": "1-1-002",
@@ -13,7 +13,7 @@
     "samples": 4,
     "min": 20000,
     "max": 100000,
-    "observedAt": "2026-11-27T03:35:42.584Z"
+    "observedAt": "2026-11-28T03:11:57.149Z"
   },
   {
     "no": "1-1-003",
@@ -21,7 +21,7 @@
     "samples": 2,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:42.601Z"
+    "observedAt": "2026-11-28T03:11:57.245Z"
   },
   {
     "no": "1-1-004",
@@ -29,7 +29,7 @@
     "samples": 7,
     "min": 4000,
     "max": 32000,
-    "observedAt": "2026-11-27T03:35:42.795Z"
+    "observedAt": "2026-11-28T03:11:57.451Z"
   },
   {
     "no": "1-1-005",
@@ -37,15 +37,15 @@
     "samples": 4,
     "min": 20000,
     "max": 61000,
-    "observedAt": "2026-11-27T03:35:42.810Z"
+    "observedAt": "2026-11-28T03:11:57.460Z"
   },
   {
     "no": "1-1-006",
     "median": 10000,
-    "samples": 8,
+    "samples": 7,
     "min": 5000,
     "max": 15000,
-    "observedAt": "2026-11-27T03:35:42.804Z"
+    "observedAt": "2026-11-28T03:11:57.540Z"
   },
   {
     "no": "1-1-007",
@@ -53,7 +53,7 @@
     "samples": 7,
     "min": 1000,
     "max": 129000,
-    "observedAt": "2026-11-27T03:35:43.018Z"
+    "observedAt": "2026-11-28T03:11:57.758Z"
   },
   {
     "no": "1-1-008",
@@ -61,7 +61,7 @@
     "samples": 4,
     "min": 11000,
     "max": 20000,
-    "observedAt": "2026-11-27T03:35:43.030Z"
+    "observedAt": "2026-11-28T03:11:57.762Z"
   },
   {
     "no": "1-1-009",
@@ -69,7 +69,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:43.008Z"
+    "observedAt": "2026-11-28T03:11:57.840Z"
   },
   {
     "no": "1-1-010",
@@ -77,7 +77,7 @@
     "samples": 3,
     "min": 15000,
     "max": 20000,
-    "observedAt": "2026-11-27T03:35:43.240Z"
+    "observedAt": "2026-11-28T03:11:58.059Z"
   },
   {
     "no": "1-1-011",
@@ -85,7 +85,7 @@
     "samples": 2,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:43.351Z"
+    "observedAt": "2026-11-28T03:11:58.358Z"
   },
   {
     "no": "1-1-012",
@@ -93,7 +93,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:43.347Z"
+    "observedAt": "2026-11-28T03:11:58.269Z"
   },
   {
     "no": "1-1-013",
@@ -101,7 +101,7 @@
     "samples": 4,
     "min": 4000,
     "max": 250000,
-    "observedAt": "2026-11-27T03:35:43.450Z"
+    "observedAt": "2026-11-28T03:11:58.555Z"
   },
   {
     "no": "1-1-014",
@@ -109,7 +109,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:43.644Z"
+    "observedAt": "2026-11-28T03:11:58.670Z"
   },
   {
     "no": "1-1-015",
@@ -117,7 +117,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:43.650Z"
+    "observedAt": "2026-11-28T03:11:58.727Z"
   },
   {
     "no": "1-1-016",
@@ -125,7 +125,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:43.754Z"
+    "observedAt": "2026-11-28T03:11:59.150Z"
   },
   {
     "no": "1-1-017",
@@ -133,7 +133,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:43.956Z"
+    "observedAt": "2026-11-28T03:11:59.076Z"
   },
   {
     "no": "1-1-018",
@@ -141,15 +141,15 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.048Z"
+    "observedAt": "2026-11-28T03:11:59.287Z"
   },
   {
     "no": "1-1-019",
     "median": 5000,
-    "samples": 45,
+    "samples": 42,
     "min": 1000,
     "max": 29999,
-    "observedAt": "2026-11-27T03:35:43.992Z"
+    "observedAt": "2026-11-28T03:11:59.398Z"
   },
   {
     "no": "1-1-020",
@@ -157,7 +157,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.311Z"
+    "observedAt": "2026-11-28T03:11:59.718Z"
   },
   {
     "no": "1-1-021",
@@ -165,7 +165,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.299Z"
+    "observedAt": "2026-11-28T03:11:59.659Z"
   },
   {
     "no": "1-1-022",
@@ -173,7 +173,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.354Z"
+    "observedAt": "2026-11-28T03:11:59.777Z"
   },
   {
     "no": "1-1-023",
@@ -181,7 +181,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.641Z"
+    "observedAt": "2026-11-28T03:12:00.057Z"
   },
   {
     "no": "1-1-024",
@@ -189,15 +189,15 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.645Z"
+    "observedAt": "2026-11-28T03:12:00.345Z"
   },
   {
     "no": "1-1-025",
-    "median": 20000,
-    "samples": 6,
+    "median": 21000,
+    "samples": 8,
     "min": 5000,
     "max": 30000,
-    "observedAt": "2026-11-27T03:35:44.574Z"
+    "observedAt": "2026-11-28T03:12:00.104Z"
   },
   {
     "no": "1-1-034",
@@ -205,7 +205,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.873Z"
+    "observedAt": "2026-11-28T03:12:00.441Z"
   },
   {
     "no": "1-1-037",
@@ -213,7 +213,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.963Z"
+    "observedAt": "2026-11-28T03:12:00.473Z"
   },
   {
     "no": "1-1-040",
@@ -221,7 +221,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:44.947Z"
+    "observedAt": "2026-11-28T03:12:00.702Z"
   },
   {
     "no": "1-1-043",
@@ -229,7 +229,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.306Z"
+    "observedAt": "2026-11-28T03:12:00.833Z"
   },
   {
     "no": "1-1-045",
@@ -237,7 +237,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.243Z"
+    "observedAt": "2026-11-28T03:12:00.876Z"
   },
   {
     "no": "1-1-046",
@@ -245,7 +245,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.290Z"
+    "observedAt": "2026-11-28T03:12:01.079Z"
   },
   {
     "no": "1-1-047",
@@ -253,7 +253,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.557Z"
+    "observedAt": "2026-11-28T03:12:01.240Z"
   },
   {
     "no": "1-1-048",
@@ -261,7 +261,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.613Z"
+    "observedAt": "2026-11-28T03:12:01.317Z"
   },
   {
     "no": "1-1-050",
@@ -269,7 +269,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.612Z"
+    "observedAt": "2026-11-28T03:12:01.456Z"
   },
   {
     "no": "1-1-054",
@@ -277,7 +277,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.886Z"
+    "observedAt": "2026-11-28T03:12:01.828Z"
   },
   {
     "no": "1-1-056",
@@ -285,7 +285,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.946Z"
+    "observedAt": "2026-11-28T03:12:01.890Z"
   },
   {
     "no": "1-1-059",
@@ -293,7 +293,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:45.922Z"
+    "observedAt": "2026-11-28T03:12:01.837Z"
   },
   {
     "no": "1-1-062",
@@ -301,7 +301,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.194Z"
+    "observedAt": "2026-11-28T03:12:02.214Z"
   },
   {
     "no": "1-1-064",
@@ -309,7 +309,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.240Z"
+    "observedAt": "2026-11-28T03:12:02.428Z"
   },
   {
     "no": "1-1-066",
@@ -317,7 +317,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.279Z"
+    "observedAt": "2026-11-28T03:12:02.306Z"
   },
   {
     "no": "1-1-067",
@@ -325,7 +325,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.500Z"
+    "observedAt": "2026-11-28T03:12:02.637Z"
   },
   {
     "no": "1-1-070",
@@ -333,7 +333,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.554Z"
+    "observedAt": "2026-11-28T03:12:02.732Z"
   },
   {
     "no": "1-1-027",
@@ -341,7 +341,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.570Z"
+    "observedAt": "2026-11-28T03:12:02.800Z"
   },
   {
     "no": "1-1-029",
@@ -349,7 +349,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.792Z"
+    "observedAt": "2026-11-28T03:12:03.087Z"
   },
   {
     "no": "1-1-031",
@@ -357,7 +357,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.878Z"
+    "observedAt": "2026-11-28T03:12:03.122Z"
   },
   {
     "no": "1-1-033",
@@ -365,7 +365,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:46.884Z"
+    "observedAt": "2026-11-28T03:12:03.189Z"
   },
   {
     "no": "1-1-036",
@@ -373,7 +373,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.098Z"
+    "observedAt": "2026-11-28T03:12:03.691Z"
   },
   {
     "no": "1-1-039",
@@ -381,7 +381,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.225Z"
+    "observedAt": "2026-11-28T03:12:03.537Z"
   },
   {
     "no": "1-1-042",
@@ -389,7 +389,7 @@
     "samples": 42,
     "min": 1000,
     "max": 29999,
-    "observedAt": "2026-11-27T03:35:47.141Z"
+    "observedAt": "2026-11-28T03:12:03.535Z"
   },
   {
     "no": "1-1-044",
@@ -397,7 +397,7 @@
     "samples": 2,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.304Z"
+    "observedAt": "2026-11-28T03:12:03.864Z"
   },
   {
     "no": "1-1-049",
@@ -405,7 +405,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.559Z"
+    "observedAt": "2026-11-28T03:12:03.923Z"
   },
   {
     "no": "1-1-052",
@@ -413,7 +413,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.539Z"
+    "observedAt": "2026-11-28T03:12:04.103Z"
   },
   {
     "no": "1-1-055",
@@ -421,7 +421,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.599Z"
+    "observedAt": "2026-11-28T03:12:04.440Z"
   },
   {
     "no": "1-1-058",
@@ -429,7 +429,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.854Z"
+    "observedAt": "2026-11-28T03:12:04.311Z"
   },
   {
     "no": "1-1-061",
@@ -437,7 +437,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.857Z"
+    "observedAt": "2026-11-28T03:12:04.517Z"
   },
   {
     "no": "1-1-068",
@@ -445,7 +445,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:47.939Z"
+    "observedAt": "2026-11-28T03:12:04.723Z"
   },
   {
     "no": "1-1-026",
@@ -453,7 +453,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.161Z"
+    "observedAt": "2026-11-28T03:12:04.848Z"
   },
   {
     "no": "1-1-028",
@@ -461,7 +461,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.197Z"
+    "observedAt": "2026-11-28T03:12:04.895Z"
   },
   {
     "no": "1-1-030",
@@ -469,7 +469,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.246Z"
+    "observedAt": "2026-11-28T03:12:05.142Z"
   },
   {
     "no": "1-1-032",
@@ -477,7 +477,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.473Z"
+    "observedAt": "2026-11-28T03:12:05.393Z"
   },
   {
     "no": "1-1-035",
@@ -485,7 +485,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.522Z"
+    "observedAt": "2026-11-28T03:12:05.317Z"
   },
   {
     "no": "1-1-038",
@@ -493,7 +493,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.564Z"
+    "observedAt": "2026-11-28T03:12:05.583Z"
   },
   {
     "no": "1-1-041",
@@ -501,7 +501,7 @@
     "samples": 4,
     "min": 10000,
     "max": 195000,
-    "observedAt": "2026-11-27T03:35:48.783Z"
+    "observedAt": "2026-11-28T03:12:05.752Z"
   },
   {
     "no": "1-1-051",
@@ -509,7 +509,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.929Z"
+    "observedAt": "2026-11-28T03:12:05.803Z"
   },
   {
     "no": "1-1-053",
@@ -517,7 +517,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:48.882Z"
+    "observedAt": "2026-11-28T03:12:06.183Z"
   },
   {
     "no": "1-1-057",
@@ -525,7 +525,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:49.079Z"
+    "observedAt": "2026-11-28T03:12:06.140Z"
   },
   {
     "no": "1-1-060",
@@ -533,7 +533,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:49.203Z"
+    "observedAt": "2026-11-28T03:12:06.248Z"
   },
   {
     "no": "1-1-063",
@@ -541,7 +541,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:49.227Z"
+    "observedAt": "2026-11-28T03:12:06.546Z"
   },
   {
     "no": "1-1-065",
@@ -549,7 +549,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:49.377Z"
+    "observedAt": "2026-11-28T03:12:06.550Z"
   },
   {
     "no": "1-1-069",
@@ -557,7 +557,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:49.533Z"
+    "observedAt": "2026-11-28T03:12:06.666Z"
   },
   {
     "no": "R-1-1",
@@ -565,23 +565,23 @@
     "samples": 42,
     "min": 1000,
     "max": 29999,
-    "observedAt": "2026-11-27T03:35:49.481Z"
+    "observedAt": "2026-11-28T03:12:06.854Z"
   },
   {
     "no": "R-1-2",
     "median": 8000,
     "samples": 3,
     "min": 5000,
-    "max": 30000,
-    "observedAt": "2026-11-27T03:35:49.734Z"
+    "max": 10000,
+    "observedAt": "2026-11-28T03:12:06.861Z"
   },
   {
     "no": "R-1-3",
     "median": 6000,
-    "samples": 11,
-    "min": 3000,
+    "samples": 9,
+    "min": 3800,
     "max": 30000,
-    "observedAt": "2026-11-27T03:35:49.707Z"
+    "observedAt": "2026-11-28T03:12:06.974Z"
   },
   {
     "no": "1-2-001",
@@ -589,7 +589,7 @@
     "samples": 2,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:49.855Z"
+    "observedAt": "2026-11-28T03:12:07.160Z"
   },
   {
     "no": "1-2-002",
@@ -597,47 +597,47 @@
     "samples": 5,
     "min": 13000,
     "max": 40000,
-    "observedAt": "2026-11-27T03:35:49.962Z"
+    "observedAt": "2026-11-28T03:12:07.134Z"
   },
   {
     "no": "1-2-003",
-    "median": 54000,
-    "samples": 3,
+    "median": 47000,
+    "samples": 4,
     "min": 30000,
     "max": 65000,
-    "observedAt": "2026-11-27T03:35:49.980Z"
+    "observedAt": "2026-11-28T03:12:07.291Z"
   },
   {
     "no": "1-2-004",
     "median": 5000,
-    "samples": 40,
+    "samples": 42,
     "min": 1000,
     "max": 29999,
-    "observedAt": "2026-11-27T03:35:50.145Z"
+    "observedAt": "2026-11-28T03:12:07.434Z"
   },
   {
     "no": "1-2-005",
     "median": 6000,
-    "samples": 11,
-    "min": 3000,
+    "samples": 9,
+    "min": 3800,
     "max": 30000,
-    "observedAt": "2026-11-27T03:35:50.217Z"
+    "observedAt": "2026-11-28T03:12:07.474Z"
   },
   {
     "no": "1-2-006",
     "median": 10000,
-    "samples": 5,
+    "samples": 6,
     "min": 4000,
     "max": 25000,
-    "observedAt": "2026-11-27T03:35:50.187Z"
+    "observedAt": "2026-11-28T03:12:07.732Z"
   },
   {
     "no": "1-2-007",
-    "median": 25000,
-    "samples": 3,
-    "min": 10000,
+    "median": 17500,
+    "samples": 4,
+    "min": 6000,
     "max": 55000,
-    "observedAt": "2026-11-27T03:35:50.350Z"
+    "observedAt": "2026-11-28T03:12:07.762Z"
   },
   {
     "no": "1-2-008",
@@ -645,15 +645,15 @@
     "samples": 4,
     "min": 10000,
     "max": 40000,
-    "observedAt": "2026-11-27T03:35:50.407Z"
+    "observedAt": "2026-11-28T03:12:07.972Z"
   },
   {
     "no": "1-2-009",
-    "median": 27000,
-    "samples": 5,
-    "min": 20000,
+    "median": 23500,
+    "samples": 6,
+    "min": 10000,
     "max": 50000,
-    "observedAt": "2026-11-27T03:35:50.419Z"
+    "observedAt": "2026-11-28T03:12:08.050Z"
   },
   {
     "no": "1-2-010",
@@ -661,7 +661,7 @@
     "samples": 5,
     "min": 7000,
     "max": 18000,
-    "observedAt": "2026-11-27T03:35:50.577Z"
+    "observedAt": "2026-11-28T03:12:08.064Z"
   },
   {
     "no": "1-2-011",
@@ -669,7 +669,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:50.715Z"
+    "observedAt": "2026-11-28T03:12:08.328Z"
   },
   {
     "no": "1-2-012",
@@ -677,7 +677,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:50.732Z"
+    "observedAt": "2026-11-28T03:12:08.412Z"
   },
   {
     "no": "1-2-013",
@@ -685,7 +685,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:50.895Z"
+    "observedAt": "2026-11-28T03:12:08.457Z"
   },
   {
     "no": "1-2-014",
@@ -693,15 +693,15 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:51.007Z"
+    "observedAt": "2026-11-28T03:12:08.699Z"
   },
   {
     "no": "1-2-015",
     "median": 8000,
     "samples": 3,
     "min": 5000,
-    "max": 30000,
-    "observedAt": "2026-11-27T03:35:51.025Z"
+    "max": 10000,
+    "observedAt": "2026-11-28T03:12:08.700Z"
   },
   {
     "no": "1-2-016",
@@ -709,7 +709,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:51.200Z"
+    "observedAt": "2026-11-28T03:12:08.845Z"
   },
   {
     "no": "1-2-017",
@@ -717,7 +717,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:51.387Z"
+    "observedAt": "2026-11-28T03:12:09.084Z"
   },
   {
     "no": "1-2-018",
@@ -725,7 +725,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:51.331Z"
+    "observedAt": "2026-11-28T03:12:09.136Z"
   },
   {
     "no": "1-2-019",
@@ -733,7 +733,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:51.509Z"
+    "observedAt": "2026-11-28T03:12:09.267Z"
   },
   {
     "no": "1-2-020",
@@ -741,15 +741,15 @@
     "samples": 4,
     "min": 20000,
     "max": 61000,
-    "observedAt": "2026-11-27T03:35:51.601Z"
+    "observedAt": "2026-11-28T03:12:09.390Z"
   },
   {
     "no": "1-2-021",
     "median": 10000,
-    "samples": 8,
+    "samples": 7,
     "min": 5000,
     "max": 15000,
-    "observedAt": "2026-11-27T03:35:51.627Z"
+    "observedAt": "2026-11-28T03:12:09.454Z"
   },
   {
     "no": "1-2-022",
@@ -757,7 +757,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.006Z"
+    "observedAt": "2026-11-28T03:12:09.686Z"
   },
   {
     "no": "1-2-023",
@@ -765,7 +765,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:51.933Z"
+    "observedAt": "2026-11-28T03:12:09.967Z"
   },
   {
     "no": "1-2-024",
@@ -773,7 +773,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:51.973Z"
+    "observedAt": "2026-11-28T03:12:09.879Z"
   },
   {
     "no": "1-2-025",
@@ -781,7 +781,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.234Z"
+    "observedAt": "2026-11-28T03:12:10.072Z"
   },
   {
     "no": "1-2-026",
@@ -789,7 +789,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.308Z"
+    "observedAt": "2026-11-28T03:12:10.479Z"
   },
   {
     "no": "1-2-027",
@@ -797,7 +797,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.393Z"
+    "observedAt": "2026-11-28T03:12:10.331Z"
   },
   {
     "no": "1-2-028",
@@ -805,7 +805,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.624Z"
+    "observedAt": "2026-11-28T03:12:10.469Z"
   },
   {
     "no": "1-2-034",
@@ -813,7 +813,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.639Z"
+    "observedAt": "2026-11-28T03:12:10.735Z"
   },
   {
     "no": "1-2-037",
@@ -821,7 +821,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.701Z"
+    "observedAt": "2026-11-28T03:12:11.010Z"
   },
   {
     "no": "1-2-040",
@@ -829,7 +829,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.923Z"
+    "observedAt": "2026-11-28T03:12:10.841Z"
   },
   {
     "no": "1-2-041",
@@ -837,7 +837,7 @@
     "samples": 2,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:52.948Z"
+    "observedAt": "2026-11-28T03:12:11.093Z"
   },
   {
     "no": "1-2-042",
@@ -845,7 +845,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:53.002Z"
+    "observedAt": "2026-11-28T03:12:11.209Z"
   },
   {
     "no": "1-2-043",
@@ -853,7 +853,7 @@
     "samples": 4,
     "min": 4000,
     "max": 250000,
-    "observedAt": "2026-11-27T03:35:53.184Z"
+    "observedAt": "2026-11-28T03:12:11.322Z"
   },
   {
     "no": "1-2-044",
@@ -861,7 +861,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:53.255Z"
+    "observedAt": "2026-11-28T03:12:11.462Z"
   },
   {
     "no": "1-2-046",
@@ -869,7 +869,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:53.331Z"
+    "observedAt": "2026-11-28T03:12:11.613Z"
   },
   {
     "no": "1-2-049",
@@ -877,7 +877,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:53.503Z"
+    "observedAt": "2026-11-28T03:12:11.695Z"
   },
   {
     "no": "1-2-051",
@@ -885,7 +885,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:53.587Z"
+    "observedAt": "2026-11-28T03:12:11.870Z"
   },
   {
     "no": "1-2-056",
@@ -893,7 +893,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:53.655Z"
+    "observedAt": "2026-11-28T03:12:11.987Z"
   },
   {
     "no": "1-2-062",
@@ -901,7 +901,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:53.821Z"
+    "observedAt": "2026-11-28T03:12:12.080Z"
   },
   {
     "no": "1-2-064",
@@ -909,15 +909,15 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.018Z"
+    "observedAt": "2026-11-28T03:12:12.247Z"
   },
   {
     "no": "1-2-069",
-    "median": 25000,
-    "samples": 3,
-    "min": 10000,
+    "median": 17500,
+    "samples": 4,
+    "min": 6000,
     "max": 55000,
-    "observedAt": "2026-11-27T03:35:53.910Z"
+    "observedAt": "2026-11-28T03:12:12.303Z"
   },
   {
     "no": "1-2-033",
@@ -925,7 +925,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.119Z"
+    "observedAt": "2026-11-28T03:12:12.506Z"
   },
   {
     "no": "1-2-036",
@@ -933,7 +933,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.253Z"
+    "observedAt": "2026-11-28T03:12:12.641Z"
   },
   {
     "no": "1-2-039",
@@ -941,7 +941,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.317Z"
+    "observedAt": "2026-11-28T03:12:12.702Z"
   },
   {
     "no": "1-2-048",
@@ -949,7 +949,7 @@
     "samples": 1,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.439Z"
+    "observedAt": "2026-11-28T03:12:12.884Z"
   },
   {
     "no": "1-2-053",
@@ -957,7 +957,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.546Z"
+    "observedAt": "2026-11-28T03:12:13.085Z"
   },
   {
     "no": "1-2-055",
@@ -965,7 +965,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.673Z"
+    "observedAt": "2026-11-28T03:12:13.165Z"
   },
   {
     "no": "1-2-058",
@@ -973,7 +973,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.773Z"
+    "observedAt": "2026-11-28T03:12:13.278Z"
   },
   {
     "no": "1-2-059",
@@ -981,7 +981,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.864Z"
+    "observedAt": "2026-11-28T03:12:13.658Z"
   },
   {
     "no": "1-2-061",
@@ -989,7 +989,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:54.953Z"
+    "observedAt": "2026-11-28T03:12:13.602Z"
   },
   {
     "no": "1-2-063",
@@ -997,7 +997,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.084Z"
+    "observedAt": "2026-11-28T03:12:13.697Z"
   },
   {
     "no": "1-2-065",
@@ -1005,7 +1005,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.153Z"
+    "observedAt": "2026-11-28T03:12:14.125Z"
   },
   {
     "no": "1-2-066",
@@ -1013,7 +1013,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.274Z"
+    "observedAt": "2026-11-28T03:12:14.048Z"
   },
   {
     "no": "1-2-068",
@@ -1021,7 +1021,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.404Z"
+    "observedAt": "2026-11-28T03:12:14.148Z"
   },
   {
     "no": "1-2-070",
@@ -1029,7 +1029,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.452Z"
+    "observedAt": "2026-11-28T03:12:14.430Z"
   },
   {
     "no": "1-2-029",
@@ -1037,7 +1037,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.639Z"
+    "observedAt": "2026-11-28T03:12:14.512Z"
   },
   {
     "no": "1-2-030",
@@ -1045,7 +1045,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.702Z"
+    "observedAt": "2026-11-28T03:12:14.575Z"
   },
   {
     "no": "1-2-031",
@@ -1053,7 +1053,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.763Z"
+    "observedAt": "2026-11-28T03:12:14.838Z"
   },
   {
     "no": "1-2-032",
@@ -1061,7 +1061,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:55.944Z"
+    "observedAt": "2026-11-28T03:12:14.913Z"
   },
   {
     "no": "1-2-035",
@@ -1069,7 +1069,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.032Z"
+    "observedAt": "2026-11-28T03:12:14.965Z"
   },
   {
     "no": "1-2-038",
@@ -1077,7 +1077,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.082Z"
+    "observedAt": "2026-11-28T03:12:15.263Z"
   },
   {
     "no": "1-2-045",
@@ -1085,7 +1085,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.475Z"
+    "observedAt": "2026-11-28T03:12:15.317Z"
   },
   {
     "no": "1-2-047",
@@ -1093,7 +1093,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.325Z"
+    "observedAt": "2026-11-28T03:12:15.335Z"
   },
   {
     "no": "1-2-050",
@@ -1101,7 +1101,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.472Z"
+    "observedAt": "2026-11-28T03:12:15.730Z"
   },
   {
     "no": "1-2-052",
@@ -1109,7 +1109,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.670Z"
+    "observedAt": "2026-11-28T03:12:15.721Z"
   },
   {
     "no": "1-2-054",
@@ -1117,7 +1117,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.783Z"
+    "observedAt": "2026-11-28T03:12:15.708Z"
   },
   {
     "no": "1-2-057",
@@ -1125,7 +1125,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.762Z"
+    "observedAt": "2026-11-28T03:12:16.102Z"
   },
   {
     "no": "1-2-060",
@@ -1133,7 +1133,7 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:56.967Z"
+    "observedAt": "2026-11-28T03:12:16.101Z"
   },
   {
     "no": "1-2-067",
@@ -1141,6 +1141,6 @@
     "samples": 0,
     "min": null,
     "max": null,
-    "observedAt": "2026-11-27T03:35:57.093Z"
+    "observedAt": "2026-11-28T03:12:16.138Z"
   }
 ]
