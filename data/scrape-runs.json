@@ -1,5 +1,19 @@
 [
   {
+    "startedAt": "2026-11-30T02:35:13.035Z",
+    "finishedAt": "2026-11-30T02:35:47.296Z",
+    "ok": true,
+    "tags": 213,
+    "places": 371,
+    "pricedTags": 26,
+    "notes": [
+      "stage cate=1 \"스타태그 스타더스트 1탄\" → 73개",
+      "stage cate=4 \"스타태그 스타더스트 2탄\" → 73개",
+      "place → 371곳",
+      "stage cate=5 \"스타태그 스타더스트 3탄\" → 73개"
+    ]
+  },
+  {
     "startedAt": "2026-11-29T01:56:53.598Z",
     "finishedAt": "2026-11-29T01:57:25.622Z",
     "ok": true,
