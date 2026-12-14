@@ -37,6 +37,11 @@ describe('stage.php 파서', () => {
     expect(tags.find((t) => t.no === '1-1-001')?.name).toBe('뮤츠');
   });
 
+  it('Chromium으로 읽은 목록의 탄 이름도 가져온다', () => {
+    const html = fixture('stage-cate1.html').replace(' selected>', ' selected="">');
+    expect(parseStagePage(html).stageLabel).toContain('1탄');
+  });
+
   it('3탄 공식 목록에서 잘못 표시된 번호는 실물 태그 번호로 읽는다', () => {
     const item = (idx: number, no: string, name: string) =>
       `<a href="/stage_pop.php?idx=${idx}"><img src="/tag.png" alt=""><h4 class="tag-list-tit">${no}</h4><p class="tag-list-txt">${name}</p></a>`;

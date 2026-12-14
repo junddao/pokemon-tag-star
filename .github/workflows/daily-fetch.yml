@@ -32,8 +32,11 @@ jobs:
       - name: 파서 회귀 테스트
         run: npm test
 
+      - name: Chromium 설치
+        run: npx playwright install --with-deps chromium
+
       - name: 공식 사이트 · 시세 수집
-        run: npm run scrape
+        run: npm run scrape -- --browser
 
       - name: 변경분 커밋
         run: |

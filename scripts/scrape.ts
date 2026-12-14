@@ -7,6 +7,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
+import { chromium, type Browser, type BrowserContext } from 'playwright';
 import { parsePlacePage, parseStagePage, parseTagDetail } from '../src/lib/parse-official.ts';
 import { parseBunjangSearch, summarizePrices } from '../src/lib/parse-prices.ts';
 import { reuseLocalImages } from '../src/lib/images.ts';
@@ -32,6 +33,9 @@ const UA = 'pokestar-fansite/1.0 (non-commercial fan site; fetches once per day)
 const args = new Set(process.argv.slice(2));
 const SKIP_PRICES = args.has('--no-prices');
 const SKIP_IMAGES = args.has('--no-images');
+const USE_BROWSER = args.has('--browser');
+let browser: Browser | undefined;
+let officialContext: BrowserContext | undefined;
 
 const notes: string[] = [];
 const startedAt = new Date().toISOString();
@@ -56,14 +60,25 @@ async function getOfficialPage<T>(label: string, route: string, parse: (html: st
   for (const [i, { base, wait }] of attempts.entries()) {
     if (wait) await delay(wait);
     try {
-      const response = await request(base + route);
-      const html = await response.text();
+      const url = base + route;
+      const page = await officialContext?.newPage();
+      let html: string;
+      try {
+        if (page) {
+          await page.goto(url, { waitUntil: 'commit' });
+          await page.locator('footer#footer').waitFor({ state: 'attached' });
+          html = await page.content();
+        } else {
+          html = await (await request(url)).text();
+        }
+      } finally {
+        await page?.close();
+      }
       try {
         return parse(html);
       } catch (error) {
         const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1].trim().replace(/\s+/g, ' ').slice(0, 100);
-        const contentType = response.headers.get('content-type') ?? '형식 미표시';
-        throw new Error(`${(error as Error).message} (HTTP ${response.status}, ${contentType}, 제목: ${title || '없음'})`, {
+        throw new Error(`${(error as Error).message} (제목: ${title || '없음'})`, {
           cause: error,
         });
       }
@@ -75,6 +90,21 @@ async function getOfficialPage<T>(label: string, route: string, parse: (html: st
     }
   }
   throw new Error(`${label} 수집 실패`);
+}
+
+/** 상세 팝업과 이미지는 목록을 연 브라우저 세션에서 가져온다. */
+async function officialResource(url: string, method = 'GET'): Promise<{ bytes: Buffer; type: string }> {
+  if (!officialContext) {
+    const res = await request(url, { method });
+    return { bytes: Buffer.from(await res.arrayBuffer()), type: res.headers.get('content-type') ?? '' };
+  }
+  const res = await officialContext.request.fetch(url, { method, timeout: REQUEST_TIMEOUT });
+  try {
+    if (!res.ok()) throw new Error(`${res.status()} ${url}`);
+    return { bytes: await res.body(), type: res.headers()['content-type'] ?? '' };
+  } finally {
+    await res.dispose();
+  }
 }
 
 /** 동시 요청 수를 묶어 상대 서버를 두드리지 않는다. */
@@ -109,17 +139,22 @@ async function collectTags(previous: Tag[]): Promise<Tag[]> {
     }
   }
   const tags = [...byNo.values()];
+  const previousImages = new Map(previous.map((tag) => [tag.no, tag.images]));
 
   // 상세 팝업에서 앞/뒷면을 채운다.
   await mapLimit(tags, 4, async (tag) => {
     try {
-      const res = await request(`${BASE}/kr/sub/stage_pop_view.php?idx=${tag.sourceIdx}`, { method: 'POST' });
-      const { front, back } = parseTagDetail(await res.text());
+      const { bytes } = await officialResource(`${BASE}/kr/sub/stage_pop_view.php?idx=${tag.sourceIdx}`, 'POST');
+      const { front, back } = parseTagDetail(bytes.toString('utf8'));
       tag.images.front = front;
       tag.images.back = back;
+      if (!front || !back) notes.push(`상세 이미지 누락: ${tag.no}`);
     } catch {
       notes.push(`상세 실패: ${tag.no}`);
     }
+    const old = previousImages.get(tag.no);
+    tag.images.front ??= old?.front ?? null;
+    tag.images.back ??= old?.back ?? null;
   });
 
   return tags.sort(compareTags);
@@ -166,7 +201,7 @@ async function downloadImages(tags: Tag[]): Promise<void> {
     const safe = tag.no.replace(/[^\w-]/g, '_');
     for (const kind of ['thumb', 'front', 'back'] as const) {
       const url = tag.images[kind];
-      if (!url) continue;
+      if (!url || url.startsWith('/')) continue;
       const ext = path.extname(new URL(url).pathname) || '.png';
       const file = `${safe}-${kind}${ext}`;
       jobs.push({ url, file, apply: (local) => { tag.images[kind] = local; } });
@@ -179,12 +214,9 @@ async function downloadImages(tags: Tag[]): Promise<void> {
       await fs.access(dest);
     } catch {
       try {
-        const res = await fetch(job.url, {
-          headers: { 'User-Agent': UA },
-          signal: AbortSignal.timeout(REQUEST_TIMEOUT),
-        });
-        if (!res.ok) throw new Error(String(res.status));
-        await fs.writeFile(dest, Buffer.from(await res.arrayBuffer()));
+        const { bytes, type } = await officialResource(job.url);
+        if (!type.startsWith('image/')) throw new Error(`예상하지 못한 이미지 응답: ${type}`);
+        await fs.writeFile(dest, bytes);
       } catch {
         notes.push(`이미지 실패: ${job.file}`);
         return;
@@ -213,6 +245,11 @@ function guard(label: string, incoming: number, previous: number): void {
 }
 
 async function main(): Promise<void> {
+  if (USE_BROWSER) {
+    browser = await chromium.launch();
+    officialContext = await browser.newContext();
+    officialContext.setDefaultTimeout(REQUEST_TIMEOUT);
+  }
   await fs.mkdir(PUBLIC_DATA, { recursive: true });
   await fs.mkdir(path.dirname(RUN_LOG), { recursive: true });
 
@@ -268,7 +305,9 @@ async function appendRun(run: ScrapeRun): Promise<void> {
   await fs.writeFile(RUN_LOG, JSON.stringify(history.slice(0, 30), null, 2) + '\n');
 }
 
-main().catch(async (err) => {
+main().finally(async () => {
+  await browser?.close();
+}).catch(async (err) => {
   const message = err instanceof Error ? err.message : String(err);
   notes.push(`중단: ${message}`);
   await appendRun({

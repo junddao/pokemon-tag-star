@@ -54,7 +54,7 @@ const PRINTED_TAG_NUMBERS: Readonly<Record<number, string>> = {
 
 /** stage.php 한 페이지에서 태그 목록을 뽑는다. */
 export function parseStagePage(html: string): { stageLabel: string; tags: Tag[] } {
-  const labelMatch = html.match(/<option value="\d+" selected>([^<]*)<\/option>/);
+  const labelMatch = html.match(/<option value="\d+"\s+selected(?:="[^"]*")?\s*>([^<]*)<\/option>/);
   const stageLabel = labelMatch ? labelMatch[1].trim() : '';
 
   // 등급 헤더를 기준으로 문서를 자르면 각 조각이 그 등급의 태그들이다.
