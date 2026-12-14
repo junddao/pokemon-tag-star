@@ -51,6 +51,17 @@ describe('점수 확정', () => {
     expect(score.tp).toBeLessThan(1);
   });
 
+  it('표본 부족 참고가는 등급 기반 TP에 영향을 주지 않는다', () => {
+    const t = tag('foo', '가이오가', 6);
+    const [score] = buildScores([t], new Map([['foo', { ...stat('foo', null, 1), referenceKrw: 1500 }]]));
+    expect(score).toMatchObject({ tp: estimateTp(t), priceKrw: null, referenceKrw: 1500, confidence: 'estimated' });
+  });
+
+  it('등급별 TP 제한과 별개로 매물 중앙값을 그대로 표시한다', () => {
+    const [score] = buildScores([tag('foo', '가이오가', 6)], new Map([['foo', stat('foo', 250000, 6)]]));
+    expect(score).toMatchObject({ tp: 400, priceKrw: 250000 });
+  });
+
   it('시세가 없으면 등급 산식으로 추정한다', () => {
     const [score] = buildScores([tag('1-2-011', '쥬피썬더', 5)], new Map());
     expect(score.confidence).toBe('estimated');

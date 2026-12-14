@@ -82,7 +82,7 @@ export default function TagPicker({
                 <span className="shrink-0 text-right text-xs tabular-nums">
                   <span className="block font-bold text-violet-100">{t.score.tp} TP</span>
                   <span className="block text-[10px] text-violet-200/40">
-                    {t.score.priceKrw != null ? `${t.score.priceKrw.toLocaleString('ko-KR')}원` : '추정'}
+                    {t.score.priceKrw != null ? `${t.score.priceKrw.toLocaleString('ko-KR')}원` : '등급 추정'}
                   </span>
                 </span>
               </button>

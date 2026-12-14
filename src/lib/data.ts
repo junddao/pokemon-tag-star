@@ -7,7 +7,7 @@ import { asset } from './site.ts';
 export interface Meta {
   updatedAt: string;
   placesUpdatedAt?: string;
-  counts: { tags: number; places: number; pricedTags: number };
+  counts: { tags: number; places: number; pricedTags: number; referenceTags?: number };
   source: string;
 }
 

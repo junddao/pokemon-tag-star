@@ -7,6 +7,7 @@ import TagCard from '@/components/TagCard';
 import AddToTrade from '@/components/AddToTrade';
 import TrackTagView from '@/components/TrackTagView';
 import { formatKrw, formatUpdatedAt, getMeta, getPrices, getTagsWithScores } from '@/lib/data';
+import { MIN_SAMPLES_BY_RARITY } from '@/lib/rarity';
 import { RARITY_THEME } from '@/lib/theme';
 import { CANONICAL } from '@/lib/site';
 
@@ -23,10 +24,11 @@ export async function generateMetadata({ params }: { params: Promise<{ no: strin
   const tag = find(no);
   if (!tag) return {};
 
-  const price = tag.score.priceKrw;
-  const priceText = price != null
-    ? `${tag.score.confidence === 'market' ? '참고 시세' : '등급 기반 추정'} 약 ${price.toLocaleString('ko-KR')}원`
-    : '시세 정보 수집 중';
+  const priceText = tag.score.priceKrw != null
+    ? `매물 시세 ${formatKrw(tag.score.priceKrw)}`
+    : tag.score.referenceKrw != null
+      ? `참고가 ${formatKrw(tag.score.referenceKrw)} (표본 ${tag.score.samples}건)`
+      : '시세 정보 수집 중';
 
   return {
     title: `${tag.name} ${tag.no} ${tag.rarityLabel} — ${priceText}`,
@@ -49,6 +51,7 @@ export default async function TagDetailPage({ params }: { params: Promise<{ no: 
   if (!tag) notFound();
 
   const all = getTagsWithScores();
+  const displayPrice = tag.score.priceKrw ?? tag.score.referenceKrw;
   const stat = getPrices().find((p) => p.no === tag.no);
   const meta = getMeta();
   const pageUrl = `${CANONICAL}/dex/${encodeURIComponent(tag.no)}/`;
@@ -73,7 +76,7 @@ export default async function TagDetailPage({ params }: { params: Promise<{ no: 
           name: `포켓몬 태그스타 ${tag.name} ${tag.rarityLabel}`,
           sku: tag.no,
           image: new URL(tag.images.front ?? tag.images.thumb, `${CANONICAL}/`).href,
-          description: `${tag.stageLabel} ${tag.rarityLabel} 태그의 도감 정보와 교환 참고 가치. 판매 매물 기반 시세 또는 등급 기반 추정치를 제공하며, 직접 판매하지 않습니다.`,
+          description: `${tag.stageLabel} ${tag.rarityLabel} 태그의 도감 정보와 교환 참고 가치. 판매 매물 기반 가격과 거래점수를 제공하며, 직접 판매하지 않습니다.`,
         },
         breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
       },
@@ -116,9 +119,9 @@ export default async function TagDetailPage({ params }: { params: Promise<{ no: 
           </div>
 
           <div className={`rounded-2xl border border-white/10 bg-white/[0.04] p-4 ring-1 ring-inset ${theme.ring}`}>
-            <p className="text-xs font-semibold text-violet-200/50">{tag.score.confidence === 'market' ? '중고 매물 기반 참고 시세' : '등급 기반 추정 시세'}</p>
-            <p className="mt-1 text-3xl font-extrabold tabular-nums text-emerald-300">
-              {formatKrw(tag.score.priceKrw)}
+            <p className="text-xs font-semibold text-violet-200/50">{tag.score.priceKrw != null ? '중고 매물 시세' : tag.score.referenceKrw != null ? '참고가 · 표본 부족' : '단품 시세'}</p>
+            <p className={`mt-1 text-3xl font-extrabold tabular-nums ${tag.score.priceKrw != null ? 'text-emerald-300' : 'text-amber-200'}`}>
+              {displayPrice != null ? formatKrw(displayPrice) : '매물 없음'}
             </p>
             <p className="mt-1 text-xs text-violet-200/50">
               거래점수 <span className="font-bold text-violet-100">{tag.score.tp} TP</span>
@@ -128,7 +131,7 @@ export default async function TagDetailPage({ params }: { params: Promise<{ no: 
                 </span>
               )}
             </p>
-            {stat?.median != null && tag.score.confidence === 'market' && (
+            {stat && (stat.median != null || stat.referenceKrw != null) && (
               <dl className="mt-3 grid grid-cols-3 gap-2 border-t border-white/10 pt-3 text-center text-[11px]">
                 <Stat label="최저" value={formatKrw(stat.min)} />
                 <Stat label="최고" value={formatKrw(stat.max)} />
@@ -137,7 +140,10 @@ export default async function TagDetailPage({ params }: { params: Promise<{ no: 
             )}
             {tag.score.confidence === 'estimated' && (
               <p className="mt-3 border-t border-white/10 pt-3 text-[11px] leading-relaxed text-violet-200/50">
-                단품 매물이 충분하지 않아 등급으로 추정했어요. 실제 교환에서는 참고만 하세요.
+                {tag.score.referenceKrw != null
+                  ? `최근 30일간 확인한 단품 매물 ${tag.score.samples}건의 참고가예요. 이 등급은 ${MIN_SAMPLES_BY_RARITY[tag.rarity]}건부터 시세를 적용해요. `
+                  : '최근 30일간 이 태그에 해당하는 단품 매물을 확인하지 못했어요. '}
+                거래점수는 등급과 인기도로 추정했어요.
               </p>
             )}
           </div>
@@ -145,7 +151,7 @@ export default async function TagDetailPage({ params }: { params: Promise<{ no: 
           <AddToTrade no={tag.no} name={tag.name} />
 
           <p className="text-[11px] leading-relaxed text-violet-200/40">
-            시세는 중고 거래 매물을 모아 계산한 중앙값이에요. 묶음 판매와 다른 게임 상품은 걸러냈지만,
+            시세와 참고가는 최근 30일 동안 확인한 번개장터 단품 판매가의 중앙값이에요. 같은 게시물은 마지막으로 확인한 가격만 반영하며,
             거래 완료를 확인한 실거래가는 아니에요. 이 사이트에서 태그를 직접 판매하지 않습니다.
             {meta.updatedAt && <> 데이터 갱신: <time dateTime={meta.updatedAt}>{formatUpdatedAt(meta.updatedAt)}</time>.</>}
           </p>

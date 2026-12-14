@@ -2,14 +2,14 @@ import type { PriceStat, Tag, TagScore } from './types.ts';
 import { MIN_SAMPLES_BY_RARITY, RARITY_BASE_TP, clampTp } from './rarity.ts';
 
 /**
- * 실거래 중앙값을 거래점수로 바꾸는 환산율.
+ * 매물 가격 중앙값을 거래점수로 바꾸는 환산율.
  * ★6 3.2만원 ≈ 80TP, ★5 4천원 ≈ 10TP 에 맞춰 잡았다.
  */
 export const KRW_PER_TP = 400;
 
 /**
  * 시세 표본이 없을 때만 쓰는 인기 가중치.
- * 실거래가 잡히면 이 값은 무시되므로, 추정을 덜 틀리게 하는 용도일 뿐이다.
+ * 매물 표본이 충분하면 이 값은 무시되므로, 추정을 덜 틀리게 하는 용도일 뿐이다.
  */
 const POPULARITY: Record<string, number> = {
   피카츄: 1.6, 뮤츠: 1.5, 뮤: 1.5, 리자몽: 1.6, 루카리오: 1.4,
@@ -33,7 +33,7 @@ export function tpFromKrw(krw: number): number {
 
 /**
  * 태그마다 거래점수를 확정한다.
- * 실거래 중앙값이 있으면 그것이 진실이고, 없으면 산식 추정에 '추정치' 표시를 단다.
+ * 매물 표본이 부족하면 등급 기반 추정 점수를 유지한다.
  */
 export function buildScores(tags: Tag[], prices: Map<string, PriceStat>): TagScore[] {
   return tags.map((tag) => {
@@ -46,7 +46,7 @@ export function buildScores(tags: Tag[], prices: Map<string, PriceStat>): TagSco
         no: tag.no,
         tp,
         confidence: 'market' as const,
-        priceKrw: tpToKrw(tp),
+        priceKrw: stat.median,
         samples: stat.samples,
       };
     }
@@ -55,6 +55,7 @@ export function buildScores(tags: Tag[], prices: Map<string, PriceStat>): TagSco
       tp: estimateTp(tag),
       confidence: 'estimated' as const,
       priceKrw: null,
+      ...(stat?.referenceKrw != null ? { referenceKrw: stat.referenceKrw } : {}),
       samples: stat?.samples ?? 0,
     };
   });

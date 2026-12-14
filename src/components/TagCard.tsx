@@ -6,7 +6,7 @@ import { RARITY_THEME } from '@/lib/theme';
 
 export default function TagCard({ tag }: { tag: TagWithScore }) {
   const theme = RARITY_THEME[tag.rarity];
-  const price = tag.score.priceKrw;
+  const { priceKrw: price, referenceKrw } = tag.score;
 
   return (
     <Link
@@ -30,13 +30,15 @@ export default function TagCard({ tag }: { tag: TagWithScore }) {
           <span className="font-mono text-[10px] text-violet-200/45">{tag.no}</span>
         </div>
         <p className="truncate text-sm font-bold text-white">{tag.name}</p>
-        <p className="mt-auto text-[11px] tabular-nums">
+        <p className="mt-auto flex flex-wrap items-baseline gap-x-1.5 text-[11px] tabular-nums">
           {price != null ? (
             <span className="font-semibold text-emerald-300">{price.toLocaleString('ko-KR')}원</span>
+          ) : referenceKrw != null ? (
+            <span className="font-semibold text-amber-200">참고 {referenceKrw.toLocaleString('ko-KR')}원 · {tag.score.samples}건</span>
           ) : (
             <span className="text-violet-200/40">시세 없음</span>
           )}
-          <span className="ml-1.5 text-violet-200/40">{tag.score.tp} TP</span>
+          <span className="text-violet-200/50">{tag.score.tp} TP{tag.score.confidence === 'estimated' && ' 추정'}</span>
         </p>
       </div>
     </Link>

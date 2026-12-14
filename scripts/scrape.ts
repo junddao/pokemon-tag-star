@@ -10,7 +10,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { chromium, type Browser, type BrowserContext } from 'playwright';
 import type { Meta } from '../src/lib/data.ts';
 import { parsePlacePage, parseStagePage, parseTagDetail } from '../src/lib/parse-official.ts';
-import { parseBunjangSearch, summarizePrices } from '../src/lib/parse-prices.ts';
+import { buildPriceSnapshot, parseBunjangSearch, searchQueries, type PriceObservation } from '../src/lib/parse-prices.ts';
 import { reuseLocalImages } from '../src/lib/images.ts';
 import { buildScores } from '../src/lib/scoring.ts';
 import type { Place, PriceStat, ScrapeRun, Tag } from '../src/lib/types.ts';
@@ -19,6 +19,8 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const PUBLIC_DATA = path.join(ROOT, 'public', 'data');
 const IMAGE_DIR = path.join(ROOT, 'public', 'tags');
 const RUN_LOG = path.join(ROOT, 'data', 'scrape-runs.json');
+
+const PRICE_HISTORY = path.join(ROOT, 'data', 'price-history.json');
 
 const BASE = 'https://pokemontagstar.co.kr';
 const OFFICIAL_WWW = 'https://www.pokemontagstar.co.kr';
@@ -223,20 +225,32 @@ async function refreshList<T>(label: string, previous: T[], collect: () => Promi
   }
 }
 
-async function collectPrices(tags: Tag[]): Promise<PriceStat[]> {
-  const allNames = [...new Set(tags.map((t) => t.name))];
-  return mapLimit(tags, 3, async (tag) => {
-    const q = encodeURIComponent(`포켓몬 태그스타 ${tag.name}`);
-    const url = `${BUNJANG}?q=${q}&policyKey=${BUNJANG_POLICY}&size=60`;
+async function collectPrices(tags: Tag[]) {
+  const previous = await readJson<PriceObservation[]>(PRICE_HISTORY, []);
+  const queries = searchQueries(tags);
+  const failures: string[] = [];
+  const searches = await mapLimit(queries, 3, async ({ name, query }) => {
+    const url = `${BUNJANG}?q=${encodeURIComponent(query)}&policyKey=${BUNJANG_POLICY}&size=60`;
     try {
       const res = await request(url, { headers: { Accept: 'application/json' } });
-      const listings = parseBunjangSearch(await res.json());
-      return summarizePrices(tag.no, listings, { name: tag.name, otherNames: allNames });
-    } catch {
-      notes.push(`시세 실패: ${tag.no} ${tag.name}`);
-      return { no: tag.no, median: null, samples: 0, min: null, max: null, observedAt: new Date().toISOString() };
+      return { name, listings: parseBunjangSearch(await res.json()) };
+    } catch (error) {
+      failures.push(`${query} — ${String(error)}`);
+      return { name, listings: [] };
     }
   });
+  if (failures.length) {
+    const message = `시세 검색 실패 ${failures.length}/${queries.length}건`;
+    notes.push(message, ...failures.slice(0, 3));
+    console.warn(`::warning::${message} — ${failures[0]}`);
+  }
+  if (failures.length === queries.length) throw new Error('번개장터 검색 전체 실패. 직전 시세를 유지합니다.');
+  const now = new Date().toISOString();
+  const snapshot = buildPriceSnapshot(tags, searches, previous, now);
+  const fresh = snapshot.history.filter((item) => item.seenAt === now).length;
+  if (!fresh) throw new Error('유효한 신규 관측 0건. 직전 시세를 유지합니다.');
+  notes.push(`시세 검색 ${queries.length}건, 이번 관측 ${fresh}건, 최근 30일 고유 매물 ${snapshot.history.length}건`);
+  return snapshot;
 }
 
 /** 공식 이미지를 내려받아 보관한다. 이미 있으면 건너뛰므로 매일 돌려도 싸다. */
@@ -315,26 +329,29 @@ async function main(): Promise<void> {
     else await downloadImages(tags);
   }
 
-  const [placeResult, prices] = await Promise.all([
+  const [placeResult, snapshot] = await Promise.all([
     placesTask,
-    SKIP_PRICES ? readJson<PriceStat[]>(path.join(PUBLIC_DATA, 'prices.json'), []) : collectPrices(tags),
+    SKIP_PRICES ? null : collectPrices(tags),
   ]);
   const places = placeResult.items;
+  const prices = snapshot?.prices ?? await readJson<PriceStat[]>(path.join(PUBLIC_DATA, 'prices.json'), []);
 
   const priceMap = new Map(prices.map((p) => [p.no, p]));
   const scores = buildScores(tags, priceMap);
   const priced = scores.filter((s) => s.confidence === 'market').length;
 
+  const references = scores.filter((s) => s.referenceKrw != null).length;
   const updatedAt = new Date().toISOString();
   await Promise.all([
     tagResult.refreshed && write('tags.json', tags),
     placeResult.refreshed && write('places.json', places),
+    snapshot && fs.writeFile(PRICE_HISTORY, JSON.stringify(snapshot.history, null, 2) + '\n'),
     write('prices.json', prices),
     write('scores.json', scores),
     write('meta.json', {
       updatedAt,
       placesUpdatedAt: placeResult.refreshed ? updatedAt : previousMeta.placesUpdatedAt ?? previousMeta.updatedAt ?? '',
-      counts: { tags: tags.length, places: places.length, pricedTags: priced },
+      counts: { tags: tags.length, places: places.length, pricedTags: priced, referenceTags: references },
       source: BASE,
     }),
   ]);
@@ -349,7 +366,7 @@ async function main(): Promise<void> {
     notes,
   });
 
-  console.log(`완료 — 태그 ${tags.length} / 매장 ${places.length} / 실거래 시세 확보 ${priced}`);
+  console.log(`완료 — 태그 ${tags.length} / 매장 ${places.length} / 매물 시세 ${priced} / 표본 부족 참고가 ${references}`);
 }
 
 async function write(name: string, data: unknown): Promise<void> {

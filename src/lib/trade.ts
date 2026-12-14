@@ -104,7 +104,7 @@ export function evaluateTrade(mine: TradeEntry[], theirs: TradeEntry[]): TradeRe
   if (estimated.length > 0) {
     warnings.push({
       kind: 'estimated',
-      message: `${estimated.length}장은 실거래 시세가 없어서 추정치로 계산했어. 판정이 정확하지 않을 수 있어.`,
+      message: `${estimated.length}장은 매물 표본이 부족해서 추정치로 계산했어. 판정이 정확하지 않을 수 있어.`,
     });
   }
 

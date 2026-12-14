@@ -31,6 +31,8 @@ export interface PriceStat {
   no: string;
   /** 표본이 모자라면 null */
   median: number | null;
+  /** 등급별 최소 표본 미달 시에만 표시하는 매물 중앙값 */
+  referenceKrw?: number;
   samples: number;
   min: number | null;
   max: number | null;
@@ -41,9 +43,11 @@ export interface TagScore {
   no: string;
   /** 거래점수 */
   tp: number;
-  /** market = 실거래 기반, estimated = 산식 추정 */
+  /** market = 판매 매물 기반, estimated = 산식 추정 */
   confidence: 'market' | 'estimated';
   priceKrw: number | null;
+  /** 거래점수에는 사용하지 않는 표본 부족 참고가 */
+  referenceKrw?: number;
   samples: number;
 }
 

@@ -1,1706 +1,1731 @@
 [
   {
     "no": "1-1-001",
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:17.335Z"
+    "referenceKrw": 49900,
+    "min": 49900,
+    "max": 49900
   },
   {
     "no": "1-1-002",
-    "median": 42500,
-    "samples": 4,
-    "min": 20000,
-    "max": 100000,
-    "observedAt": "2026-12-14T02:13:17.400Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-1-003",
-    "median": null,
-    "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:17.438Z"
+    "samples": 4,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 25000,
+    "min": 15000,
+    "max": 40000
   },
   {
     "no": "1-1-004",
-    "median": 16500,
-    "samples": 8,
+    "samples": 7,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 18000,
     "min": 4000,
-    "max": 32000,
-    "observedAt": "2026-12-14T02:13:17.743Z"
+    "max": 32000
   },
   {
     "no": "1-1-005",
-    "median": 30000,
-    "samples": 5,
+    "samples": 4,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 25000,
     "min": 5000,
-    "max": 61000,
-    "observedAt": "2026-12-14T02:13:17.856Z"
+    "max": 61000
   },
   {
     "no": "1-1-006",
-    "median": 10000,
-    "samples": 8,
-    "min": 1500,
-    "max": 15000,
-    "observedAt": "2026-12-14T02:13:17.842Z"
+    "samples": 4,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 12500,
+    "min": 5000,
+    "max": 28000
   },
   {
     "no": "1-1-007",
-    "median": 85000,
     "samples": 7,
-    "min": 1000,
-    "max": 129000,
-    "observedAt": "2026-12-14T02:13:18.206Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 85000,
+    "min": 1004,
+    "max": 129000
   },
   {
     "no": "1-1-008",
-    "median": 13000,
-    "samples": 5,
-    "min": 11000,
-    "max": 28000,
-    "observedAt": "2026-12-14T02:13:18.292Z"
+    "samples": 6,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 12500,
+    "min": 8000,
+    "max": 25000
   },
   {
     "no": "1-1-009",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:18.258Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 35000,
+    "min": 35000,
+    "max": 35000
   },
   {
     "no": "1-1-010",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:18.676Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 15000,
+    "min": 15000,
+    "max": 15000
   },
   {
     "no": "1-1-011",
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:18.925Z"
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-012",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:18.824Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-013",
-    "median": null,
     "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:19.102Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 4500,
+    "min": 4000,
+    "max": 5000
   },
   {
     "no": "1-1-014",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:19.209Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-015",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:19.526Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-016",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:19.566Z"
+    "max": null
   },
   {
     "no": "1-1-017",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:19.635Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-018",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:19.966Z"
+    "max": null
   },
   {
     "no": "1-1-019",
-    "median": 6400,
-    "samples": 35,
-    "min": 1000,
-    "max": 29999,
-    "observedAt": "2026-12-14T02:13:19.989Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-1-020",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:20.115Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-021",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:20.572Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-022",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:20.444Z"
+    "max": null
   },
   {
     "no": "1-1-023",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:20.562Z"
+    "max": null
   },
   {
     "no": "1-1-024",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:20.895Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
+    "min": 5000,
+    "max": 5000
   },
   {
     "no": "1-1-025",
-    "median": 7440,
-    "samples": 7,
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5000,
     "min": 5000,
-    "max": 15000,
-    "observedAt": "2026-12-14T02:13:21.137Z"
+    "max": 5000
   },
   {
     "no": "1-1-034",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:21.103Z"
+    "max": null
   },
   {
     "no": "1-1-037",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:21.381Z"
+    "max": null
   },
   {
     "no": "1-1-040",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:21.560Z"
+    "max": null
   },
   {
     "no": "1-1-043",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:21.583Z"
+    "max": null
   },
   {
     "no": "1-1-045",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:21.920Z"
+    "max": null
   },
   {
     "no": "1-1-046",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:22.173Z"
+    "max": null
   },
   {
     "no": "1-1-047",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:22.049Z"
+    "max": null
   },
   {
     "no": "1-1-048",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:22.402Z"
+    "max": null
   },
   {
     "no": "1-1-050",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:22.515Z"
+    "max": null
   },
   {
     "no": "1-1-054",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:22.539Z"
+    "max": null
   },
   {
     "no": "1-1-056",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:22.811Z"
+    "max": null
   },
   {
     "no": "1-1-059",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:23.002Z"
+    "max": null
   },
   {
     "no": "1-1-062",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:22.971Z"
+    "max": null
   },
   {
     "no": "1-1-064",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:23.262Z"
+    "max": null
   },
   {
     "no": "1-1-066",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:23.511Z"
+    "max": null
   },
   {
     "no": "1-1-067",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:23.523Z"
+    "max": null
   },
   {
     "no": "1-1-070",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:23.719Z"
+    "max": null
   },
   {
     "no": "1-1-027",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:24.066Z"
+    "max": null
   },
   {
     "no": "1-1-029",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:23.918Z"
+    "max": null
   },
   {
     "no": "1-1-031",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:24.211Z"
+    "max": null
   },
   {
     "no": "1-1-033",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:24.364Z"
+    "max": null
   },
   {
     "no": "1-1-036",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:24.693Z"
+    "max": null
   },
   {
     "no": "1-1-039",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:24.645Z"
+    "max": null
   },
   {
     "no": "1-1-042",
-    "median": 6400,
-    "samples": 35,
-    "min": 1000,
-    "max": 29999,
-    "observedAt": "2026-12-14T02:13:24.751Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-1-044",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:24.957Z"
+    "max": null
   },
   {
     "no": "1-1-049",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:25.133Z"
+    "max": null
   },
   {
     "no": "1-1-052",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:25.200Z"
+    "max": null
   },
   {
     "no": "1-1-055",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:25.561Z"
+    "max": null
   },
   {
     "no": "1-1-058",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:25.567Z"
+    "max": null
   },
   {
     "no": "1-1-061",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:25.665Z"
+    "max": null
   },
   {
     "no": "1-1-068",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:25.974Z"
+    "max": null
   },
   {
     "no": "1-1-026",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:26.053Z"
+    "max": null
   },
   {
     "no": "1-1-028",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:26.114Z"
+    "max": null
   },
   {
     "no": "1-1-030",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:26.468Z"
+    "max": null
   },
   {
     "no": "1-1-032",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:26.762Z"
+    "max": null
   },
   {
     "no": "1-1-035",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:26.793Z"
+    "max": null
   },
   {
     "no": "1-1-038",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:26.923Z"
+    "max": null
   },
   {
     "no": "1-1-041",
-    "median": 16000,
-    "samples": 3,
-    "min": 10000,
-    "max": 195000,
-    "observedAt": "2026-12-14T02:13:27.414Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-1-051",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:27.295Z"
+    "max": null
   },
   {
     "no": "1-1-053",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:27.413Z"
+    "max": null
   },
   {
     "no": "1-1-057",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:27.919Z"
+    "max": null
   },
   {
     "no": "1-1-060",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:27.870Z"
+    "max": null
   },
   {
     "no": "1-1-063",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:27.836Z"
+    "max": null
   },
   {
     "no": "1-1-065",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:28.446Z"
+    "max": null
   },
   {
     "no": "1-1-069",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:28.310Z"
+    "max": null
   },
   {
     "no": "R-1-1",
-    "median": 6400,
-    "samples": 35,
-    "min": 1000,
-    "max": 29999,
-    "observedAt": "2026-12-14T02:13:28.535Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "R-1-2",
-    "median": 3750,
-    "samples": 12,
-    "min": 1700,
-    "max": 25000,
-    "observedAt": "2026-12-14T02:13:28.685Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "R-1-3",
-    "median": 6000,
-    "samples": 9,
-    "min": 1700,
-    "max": 30000,
-    "observedAt": "2026-12-14T02:13:28.828Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-2-001",
+    "samples": 6,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": 22450,
-    "samples": 4,
     "min": 14000,
-    "max": 35000,
-    "observedAt": "2026-12-14T02:13:28.905Z"
+    "max": 35000
   },
   {
     "no": "1-2-002",
+    "samples": 8,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": 22450,
-    "samples": 6,
     "min": 10000,
-    "max": 40000,
-    "observedAt": "2026-12-14T02:13:29.115Z"
+    "max": 70000
   },
   {
     "no": "1-2-003",
-    "median": 42000,
-    "samples": 5,
-    "min": 30000,
-    "max": 65000,
-    "observedAt": "2026-12-14T02:13:29.253Z"
+    "samples": 7,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 50000,
+    "min": 37230,
+    "max": 65000
   },
   {
     "no": "1-2-004",
-    "median": 6400,
-    "samples": 35,
-    "min": 1000,
-    "max": 29999,
-    "observedAt": "2026-12-14T02:13:29.336Z"
+    "samples": 9,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 10000,
+    "min": 6500,
+    "max": 16000
   },
   {
     "no": "1-2-005",
-    "median": 6000,
-    "samples": 9,
-    "min": 1700,
-    "max": 30000,
-    "observedAt": "2026-12-14T02:13:29.492Z"
+    "samples": 8,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 9000,
+    "min": 3190,
+    "max": 30000
   },
   {
     "no": "1-2-006",
+    "samples": 11,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": 9000,
-    "samples": 7,
     "min": 3190,
-    "max": 25000,
-    "observedAt": "2026-12-14T02:13:29.855Z"
+    "max": 25000
   },
   {
     "no": "1-2-007",
-    "median": 17000,
-    "samples": 4,
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 5310,
     "min": 5310,
-    "max": 55000,
-    "observedAt": "2026-12-14T02:13:29.896Z"
+    "max": 5310
   },
   {
     "no": "1-2-008",
-    "median": 16750,
-    "samples": 4,
-    "min": 13000,
-    "max": 40000,
-    "observedAt": "2026-12-14T02:13:29.873Z"
+    "samples": 3,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 18500,
+    "min": 15000,
+    "max": 40000
   },
   {
     "no": "1-2-009",
-    "median": 20000,
     "samples": 8,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 20000,
     "min": 10000,
-    "max": 50000,
-    "observedAt": "2026-12-14T02:13:30.286Z"
+    "max": 50000
   },
   {
     "no": "1-2-010",
-    "median": null,
     "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:30.264Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 14000,
+    "min": 10000,
+    "max": 18000
   },
   {
     "no": "1-2-011",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:30.356Z"
+    "max": null
   },
   {
     "no": "1-2-012",
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:30.687Z"
+    "referenceKrw": 2300,
+    "min": 2300,
+    "max": 2300
   },
   {
     "no": "1-2-013",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:30.944Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 2300,
+    "min": 2300,
+    "max": 2300
   },
   {
     "no": "1-2-014",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:30.814Z"
+    "max": null
   },
   {
     "no": "1-2-015",
-    "median": 3750,
-    "samples": 12,
-    "min": 1700,
-    "max": 25000,
-    "observedAt": "2026-12-14T02:13:31.045Z"
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 2300,
+    "min": 2300,
+    "max": 2300
   },
   {
     "no": "1-2-016",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:31.177Z"
+    "max": null
   },
   {
     "no": "1-2-017",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:31.436Z"
+    "max": null
   },
   {
     "no": "1-2-018",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:31.540Z"
+    "max": null
   },
   {
     "no": "1-2-019",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:31.810Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 2300,
+    "min": 2300,
+    "max": 2300
   },
   {
     "no": "1-2-020",
-    "median": 30000,
-    "samples": 5,
-    "min": 5000,
-    "max": 61000,
-    "observedAt": "2026-12-14T02:13:32.003Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-2-021",
-    "median": 10000,
-    "samples": 8,
-    "min": 1500,
-    "max": 15000,
-    "observedAt": "2026-12-14T02:13:32.104Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-2-022",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:32.252Z"
+    "max": null
   },
   {
     "no": "1-2-023",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:32.511Z"
+    "max": null
   },
   {
     "no": "1-2-024",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:32.475Z"
+    "max": null
   },
   {
     "no": "1-2-025",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:32.782Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 2300,
+    "min": 2300,
+    "max": 2300
   },
   {
     "no": "1-2-026",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:32.939Z"
+    "max": null
   },
   {
     "no": "1-2-027",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:33.016Z"
+    "max": null
   },
   {
     "no": "1-2-028",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:33.259Z"
+    "max": null
   },
   {
     "no": "1-2-034",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:33.387Z"
+    "max": null
   },
   {
     "no": "1-2-037",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:33.428Z"
+    "max": null
   },
   {
     "no": "1-2-040",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:33.742Z"
+    "max": null
   },
   {
     "no": "1-2-041",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:33.908Z"
+    "max": null
   },
   {
     "no": "1-2-042",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:33.906Z"
+    "max": null
   },
   {
     "no": "1-2-043",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:34.365Z"
+    "max": null
   },
   {
     "no": "1-2-044",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:34.388Z"
+    "max": null
   },
   {
     "no": "1-2-046",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:34.458Z"
+    "max": null
   },
   {
     "no": "1-2-049",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:34.902Z"
+    "max": null
   },
   {
     "no": "1-2-051",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:34.934Z"
+    "max": null
   },
   {
     "no": "1-2-056",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:35.095Z"
+    "max": null
   },
   {
     "no": "1-2-062",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:35.358Z"
+    "max": null
   },
   {
     "no": "1-2-064",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:35.385Z"
+    "max": null
   },
   {
     "no": "1-2-069",
-    "median": 17000,
-    "samples": 4,
-    "min": 5310,
-    "max": 55000,
-    "observedAt": "2026-12-14T02:13:35.543Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-2-033",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:36.006Z"
+    "max": null
   },
   {
     "no": "1-2-036",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:35.845Z"
+    "max": null
   },
   {
     "no": "1-2-039",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:36.040Z"
+    "max": null
   },
   {
     "no": "1-2-048",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:36.334Z"
+    "max": null
   },
   {
     "no": "1-2-053",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:36.476Z"
+    "max": null
   },
   {
     "no": "1-2-055",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:36.475Z"
+    "max": null
   },
   {
     "no": "1-2-058",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:36.915Z"
+    "max": null
   },
   {
     "no": "1-2-059",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:37.104Z"
+    "max": null
   },
   {
     "no": "1-2-061",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:36.844Z"
+    "max": null
   },
   {
     "no": "1-2-063",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:37.481Z"
+    "max": null
   },
   {
     "no": "1-2-065",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:37.349Z"
+    "max": null
   },
   {
     "no": "1-2-066",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:37.532Z"
+    "max": null
   },
   {
     "no": "1-2-068",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:37.803Z"
+    "max": null
   },
   {
     "no": "1-2-070",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:37.934Z"
+    "max": null
   },
   {
     "no": "1-2-029",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:37.902Z"
+    "max": null
   },
   {
     "no": "1-2-030",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:38.292Z"
+    "max": null
   },
   {
     "no": "1-2-031",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:38.358Z"
+    "max": null
   },
   {
     "no": "1-2-032",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:38.385Z"
+    "max": null
   },
   {
     "no": "1-2-035",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:38.767Z"
+    "max": null
   },
   {
     "no": "1-2-038",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:38.860Z"
+    "max": null
   },
   {
     "no": "1-2-045",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:38.853Z"
+    "max": null
   },
   {
     "no": "1-2-047",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:39.231Z"
+    "max": null
   },
   {
     "no": "1-2-050",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:39.371Z"
+    "max": null
   },
   {
     "no": "1-2-052",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:39.286Z"
+    "max": null
   },
   {
     "no": "1-2-054",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:39.844Z"
+    "max": null
   },
   {
     "no": "1-2-057",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:39.730Z"
+    "max": null
   },
   {
     "no": "1-2-060",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:39.721Z"
+    "max": null
   },
   {
     "no": "1-2-067",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:40.250Z"
+    "max": null
   },
   {
     "no": "1-3-001",
-    "median": 18000,
-    "samples": 4,
+    "samples": 5,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 20000,
     "min": 16000,
-    "max": 20000,
-    "observedAt": "2026-12-14T02:13:40.131Z"
+    "max": 34000
   },
   {
     "no": "1-3-002",
-    "median": null,
-    "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:40.300Z"
+    "samples": 3,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 33000,
+    "min": 18000,
+    "max": 50000
   },
   {
     "no": "1-3-003",
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 0,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:40.571Z"
+    "referenceKrw": 26000,
+    "min": 26000,
+    "max": 26000
   },
   {
     "no": "1-3-004",
-    "median": null,
     "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:40.626Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 22500,
+    "min": 20000,
+    "max": 25000
   },
   {
     "no": "1-3-005",
-    "median": null,
     "samples": 1,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:40.712Z"
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "referenceKrw": 29990,
+    "min": 29990,
+    "max": 29990
   },
   {
     "no": "1-3-006",
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:41.077Z"
+    "referenceKrw": 65000,
+    "min": 65000,
+    "max": 65000
   },
   {
     "no": "1-3-007",
+    "samples": 1,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 0,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:41.070Z"
+    "referenceKrw": 21000,
+    "min": 21000,
+    "max": 21000
   },
   {
     "no": "1-3-008",
-    "median": 7440,
-    "samples": 7,
-    "min": 5000,
-    "max": 15000,
-    "observedAt": "2026-12-14T02:13:41.204Z"
+    "samples": 6,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 10000,
+    "min": 7000,
+    "max": 23000
   },
   {
     "no": "1-3-009",
-    "median": null,
-    "samples": 2,
-    "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:41.489Z"
+    "samples": 3,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": 12000,
+    "min": 7440,
+    "max": 18000
   },
   {
     "no": "1-3-010",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:41.533Z"
+    "max": null
   },
   {
     "no": "1-3-011",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:41.557Z"
+    "max": null
   },
   {
     "no": "1-3-012",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:41.944Z"
+    "max": null
   },
   {
     "no": "1-3-013",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:42.000Z"
+    "max": null
   },
   {
     "no": "1-3-014",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:42.232Z"
+    "max": null
   },
   {
     "no": "1-3-015",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:42.446Z"
+    "max": null
   },
   {
     "no": "1-3-016",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:42.460Z"
+    "max": null
   },
   {
     "no": "1-3-017",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:42.666Z"
+    "max": null
   },
   {
     "no": "1-3-018",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:42.873Z"
+    "max": null
   },
   {
     "no": "1-3-019",
-    "median": 6400,
-    "samples": 35,
-    "min": 1000,
-    "max": 29999,
-    "observedAt": "2026-12-14T02:13:42.840Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-3-020",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:43.300Z"
+    "max": null
   },
   {
     "no": "1-3-021",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:43.297Z"
+    "max": null
   },
   {
     "no": "1-3-022",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:43.490Z"
+    "max": null
   },
   {
     "no": "1-3-023",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:43.749Z"
+    "max": null
   },
   {
     "no": "1-3-024",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:43.724Z"
+    "max": null
   },
   {
     "no": "1-3-025",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:43.925Z"
+    "max": null
   },
   {
     "no": "1-3-026",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:44.171Z"
+    "max": null
   },
   {
     "no": "1-3-031",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:44.410Z"
+    "max": null
   },
   {
     "no": "1-3-034",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:44.380Z"
+    "max": null
   },
   {
     "no": "1-3-037",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:44.604Z"
+    "max": null
   },
   {
     "no": "1-3-040",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:44.742Z"
+    "max": null
   },
   {
     "no": "1-3-042",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:44.889Z"
+    "max": null
   },
   {
     "no": "1-3-045",
-    "median": 10000,
-    "samples": 8,
-    "min": 1500,
-    "max": 15000,
-    "observedAt": "2026-12-14T02:13:44.977Z"
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
+    "min": null,
+    "max": null
   },
   {
     "no": "1-3-048",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:45.360Z"
+    "max": null
   },
   {
     "no": "1-3-051",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:45.364Z"
+    "max": null
   },
   {
     "no": "1-3-053",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:45.470Z"
+    "max": null
   },
   {
     "no": "1-3-056",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:45.809Z"
+    "max": null
   },
   {
     "no": "1-3-058",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:45.824Z"
+    "max": null
   },
   {
     "no": "1-3-061",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 2,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:45.897Z"
+    "max": null
   },
   {
     "no": "1-3-062",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:46.296Z"
+    "max": null
   },
   {
     "no": "1-3-064",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:46.209Z"
+    "max": null
   },
   {
     "no": "1-3-067",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:46.520Z"
+    "max": null
   },
   {
     "no": "1-3-070",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:46.668Z"
+    "max": null
   },
   {
     "no": "1-3-027",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:46.785Z"
+    "max": null
   },
   {
     "no": "1-3-028",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:46.980Z"
+    "max": null
   },
   {
     "no": "1-3-030",
+    "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
     "median": null,
-    "samples": 1,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:47.088Z"
+    "max": null
   },
   {
     "no": "1-3-033",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:47.217Z"
+    "max": null
   },
   {
     "no": "1-3-036",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:47.486Z"
+    "max": null
   },
   {
     "no": "1-3-039",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:47.560Z"
+    "max": null
   },
   {
     "no": "1-3-044",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:47.756Z"
+    "max": null
   },
   {
     "no": "1-3-047",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:47.859Z"
+    "max": null
   },
   {
     "no": "1-3-050",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:48.013Z"
+    "max": null
   },
   {
     "no": "1-3-055",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:48.270Z"
+    "max": null
   },
   {
     "no": "1-3-057",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:48.314Z"
+    "max": null
   },
   {
     "no": "1-3-060",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:48.509Z"
+    "max": null
   },
   {
     "no": "1-3-066",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:48.725Z"
+    "max": null
   },
   {
     "no": "1-3-069",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:48.773Z"
+    "max": null
   },
   {
     "no": "1-3-029",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:48.892Z"
+    "max": null
   },
   {
     "no": "1-3-032",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:49.191Z"
+    "max": null
   },
   {
     "no": "1-3-035",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:49.247Z"
+    "max": null
   },
   {
     "no": "1-3-038",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:49.383Z"
+    "max": null
   },
   {
     "no": "1-3-041",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:49.684Z"
+    "max": null
   },
   {
     "no": "1-3-043",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:49.698Z"
+    "max": null
   },
   {
     "no": "1-3-046",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:49.835Z"
+    "max": null
   },
   {
     "no": "1-3-049",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:50.450Z"
+    "max": null
   },
   {
     "no": "1-3-052",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:50.148Z"
+    "max": null
   },
   {
     "no": "1-3-054",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:50.327Z"
+    "max": null
   },
   {
     "no": "1-3-059",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:50.630Z"
+    "max": null
   },
   {
     "no": "1-3-063",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:50.941Z"
+    "max": null
   },
   {
     "no": "1-3-065",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:50.899Z"
+    "max": null
   },
   {
     "no": "1-3-068",
-    "median": null,
     "samples": 0,
+    "observedAt": "2026-12-14T02:19:51.870Z",
+    "median": null,
     "min": null,
-    "max": null,
-    "observedAt": "2026-12-14T02:13:50.981Z"
+    "max": null
   }
 ]

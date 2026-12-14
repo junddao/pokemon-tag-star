@@ -42,14 +42,14 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add public/data public/tags data/scrape-runs.json
+          git add public/data public/tags data/scrape-runs.json data/price-history.json
           if git diff --staged --quiet; then
             echo "변경 없음"
             exit 0
           fi
           SUMMARY=$(node -e "
             const m = require('./public/data/meta.json');
-            process.stdout.write(\`태그 \${m.counts.tags} / 매장 \${m.counts.places} / 시세 \${m.counts.pricedTags}\`);
+            process.stdout.write(\`태그 \${m.counts.tags} / 매장 \${m.counts.places} / 시세 \${m.counts.pricedTags} / 참고가 \${m.counts.referenceTags}\`);
           ")
           git commit -m "chore: 데이터 갱신 — $SUMMARY"
           git push

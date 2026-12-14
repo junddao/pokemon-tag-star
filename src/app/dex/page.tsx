@@ -19,8 +19,10 @@ export default function DexPage() {
       <header className="mb-6">
         <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">태그 도감</h1>
         <p className="mt-2 text-sm text-violet-200/60">
-          전체 {meta.counts.tags}개 · 중고 매물 시세 확보 {meta.counts.pricedTags}개.
-          시세가 없는 태그는 등급으로 추정한 값이에요.
+          전체 {meta.counts.tags}개 · 매물 시세 {meta.counts.pricedTags}개 · 표본 부족 참고가 {meta.counts.referenceTags ?? 0}개
+        </p>
+        <p className="mt-1 text-xs leading-relaxed text-violet-200/60">
+          최근 30일간 확인한 단품 판매가의 중앙값이에요. 표본이 부족하면 참고가만 표시하고 거래점수는 등급으로 추정해요.
         </p>
       </header>
       <DexBrowser tags={tags} stages={stages} />

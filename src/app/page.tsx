@@ -123,7 +123,7 @@ export default function HomePage() {
         <h2 className="text-lg font-bold text-violet-100">태그스타 도감 이용 안내</h2>
         <div>
           <h3 className="font-bold text-violet-100">포켓몬 태그스타 시세는 어디서 확인하나요?</h3>
-          <p className="mt-1"><Link href="/dex" className="underline">태그 도감</Link>에서 포켓몬 이름이나 태그 번호를 검색하면 개별 태그의 참고 시세와 거래점수(TP)를 확인할 수 있어요. 시세는 중고 판매 매물을 바탕으로 계산한 값이며, 거래 완료 가격을 확인한 실거래가는 아닙니다. 표본이 부족한 태그에는 등급 기반 추정치를 표시합니다.</p>
+          <p className="mt-1"><Link href="/dex" className="underline">태그 도감</Link>에서 포켓몬 이름이나 태그 번호를 검색하면 개별 태그의 참고 시세와 거래점수(TP)를 확인할 수 있어요. 시세는 중고 판매 매물을 바탕으로 계산한 값이며, 거래 완료 가격을 확인한 실거래가는 아닙니다. 표본이 부족하면 참고가를 별도로 표시하고 거래점수는 등급과 인기도로 추정합니다.</p>
         </div>
         <div>
           <h3 className="font-bold text-violet-100">태그 교환 가치는 어떻게 비교하나요?</h3>

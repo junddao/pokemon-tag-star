@@ -43,8 +43,12 @@ export default function DexBrowser({ tags, stages }: { tags: TagWithScore[]; sta
       b.rarity - a.rarity || b.score.tp - a.score.tp || a.no.localeCompare(b.no);
 
     return filtered.sort((a, b) => {
-      if (sort === 'price-desc') return b.score.tp - a.score.tp || byRarity(a, b);
-      if (sort === 'price-asc') return a.score.tp - b.score.tp || byRarity(a, b);
+      if (sort === 'price-desc' || sort === 'price-asc') {
+        const left = a.score.priceKrw ?? a.score.referenceKrw;
+        const right = b.score.priceKrw ?? b.score.referenceKrw;
+        if (left == null || right == null) return Number(left == null) - Number(right == null) || byRarity(a, b);
+        return (sort === 'price-desc' ? right - left : left - right) || byRarity(a, b);
+      }
       if (sort === 'no') return a.no.localeCompare(b.no);
       return byRarity(a, b);
     });
