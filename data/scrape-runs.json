@@ -1,5 +1,23 @@
 [
   {
+    "startedAt": "2026-12-14T02:09:29.508Z",
+    "finishedAt": "2026-12-14T02:10:59.550Z",
+    "ok": true,
+    "tags": 213,
+    "places": 368,
+    "pricedTags": 28,
+    "notes": [
+      "설치장소 1/3 (https://pokemontagstar.co.kr/kr/sub/place.php): Error: HTTP 403 /kr/sub/place.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\"",
+      "1탄 태그 1/3 (https://pokemontagstar.co.kr/kr/sub/stage.php?cate=1): Error: HTTP 403 /kr/sub/stage.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\"",
+      "설치장소 2/3 (https://www.pokemontagstar.co.kr/kr/sub/place.php): Error: HTTP 403 /kr/sub/place.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\"",
+      "1탄 태그 2/3 (https://www.pokemontagstar.co.kr/kr/sub/stage.php?cate=1): Error: HTTP 403 /kr/sub/stage.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\"",
+      "1탄 태그 3/3 (https://pokemontagstar.co.kr/kr/sub/stage.php?cate=1): Error: HTTP 403 /kr/sub/stage.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\"",
+      "태그 갱신 실패 — 기존 213건 유지. Error: 1탄 태그 3/3 (https://pokemontagstar.co.kr/kr/sub/stage.php?cate=1): Error: HTTP 403 /kr/sub/stage.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\"",
+      "설치장소 3/3 (https://pokemontagstar.co.kr/kr/sub/place.php): Error: HTTP 403 /kr/sub/place.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\"",
+      "설치장소 갱신 실패 — 기존 368건 유지. Error: 설치장소 3/3 (https://pokemontagstar.co.kr/kr/sub/place.php): Error: HTTP 403 /kr/sub/place.php — Error: response.text: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation. — TimeoutError: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\""
+    ]
+  },
+  {
     "startedAt": "2026-12-14T01:58:52.224Z",
     "finishedAt": "2026-12-14T01:59:44.129Z",
     "ok": true,
