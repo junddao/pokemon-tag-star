@@ -2,12 +2,13 @@
  * 공식 사이트와 중고 시세를 하루 한 번 수집해 public/data/*.json 을 만든다.
  *
  * 남의 사이트에 의존하므로 "언젠가 깨진다"를 전제로 짰다.
- * 수집 결과가 비거나 급감하면 기존 파일을 건드리지 않고 실패로 끝낸다.
+ * 공식 목록이 비거나 급감하면 해당 목록의 직전 데이터를 유지하고 시세는 계속 갱신한다.
  */
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { chromium, type Browser, type BrowserContext } from 'playwright';
+import type { Meta } from '../src/lib/data.ts';
 import { parsePlacePage, parseStagePage, parseTagDetail } from '../src/lib/parse-official.ts';
 import { parseBunjangSearch, summarizePrices } from '../src/lib/parse-prices.ts';
 import { reuseLocalImages } from '../src/lib/images.ts';
@@ -50,6 +51,46 @@ async function request(url: string, init?: RequestInit): Promise<Response> {
   return res;
 }
 
+/** 지도 SDK 등이 DOM 생성을 막아도 목록은 원본 HTML에 있다. 중간 안내 페이지 이후의 문서도 검사한다. */
+async function readOfficialDocument<T>(url: string, parse: (html: string) => T): Promise<T> {
+  if (!officialContext) {
+    const response = await request(url);
+    return parse(await response.text());
+  }
+
+  const page = await officialContext.newPage();
+  const pathname = new URL(url).pathname;
+  let result: T | undefined;
+  let lastResponse = '목록 문서 응답 없음';
+  try {
+    await Promise.all([
+      page.waitForResponse(async (response) => {
+        if (!response.request().isNavigationRequest() || response.frame() !== page.mainFrame()) return false;
+        if (new URL(response.url()).pathname !== pathname) return false;
+        lastResponse = `HTTP ${response.status()} ${pathname}`;
+        if (!response.ok()) return false;
+        try {
+          const html = await response.text();
+          const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1].trim().replace(/\s+/g, ' ').slice(0, 100);
+          lastResponse += ` (${html.length}자, 제목: ${title || '없음'})`;
+          result = parse(html);
+          return true;
+        } catch (error) {
+          lastResponse += ` — ${String(error)}`;
+          return false;
+        }
+      }),
+      page.goto(url, { waitUntil: 'commit' }),
+    ]);
+    if (result === undefined) throw new Error('목록 데이터 없음');
+    return result;
+  } catch (error) {
+    throw new Error(`${lastResponse} — ${String(error)}`, { cause: error });
+  } finally {
+    await page.close();
+  }
+}
+
 /** 빈 페이지도 HTTP 200으로 올 수 있으므로 파싱과 검증까지 다시 시도한다. */
 async function getOfficialPage<T>(label: string, route: string, parse: (html: string) => T): Promise<T> {
   const attempts = [
@@ -60,28 +101,7 @@ async function getOfficialPage<T>(label: string, route: string, parse: (html: st
   for (const [i, { base, wait }] of attempts.entries()) {
     if (wait) await delay(wait);
     try {
-      const url = base + route;
-      const page = await officialContext?.newPage();
-      let html: string;
-      try {
-        if (page) {
-          await page.goto(url, { waitUntil: 'commit' });
-          await page.locator('footer#footer').waitFor({ state: 'attached' });
-          html = await page.content();
-        } else {
-          html = await (await request(url)).text();
-        }
-      } finally {
-        await page?.close();
-      }
-      try {
-        return parse(html);
-      } catch (error) {
-        const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1].trim().replace(/\s+/g, ' ').slice(0, 100);
-        throw new Error(`${(error as Error).message} (제목: ${title || '없음'})`, {
-          cause: error,
-        });
-      }
+      return await readOfficialDocument(base + route, parse);
     } catch (error) {
       const message = `${label} ${i + 1}/${attempts.length} (${base}${route}): ${String(error)}`;
       notes.push(message);
@@ -176,6 +196,20 @@ async function collectPlaces(previousCount: number): Promise<Place[]> {
   return places;
 }
 
+async function refreshList<T>(label: string, previous: T[], collect: () => Promise<T[]>) {
+  try {
+    const items = await collect();
+    guard(label, items.length, previous.length);
+    return { items, refreshed: true };
+  } catch (error) {
+    const message = `${label} 갱신 실패 — 기존 ${previous.length}건 유지`;
+    notes.push(`${message}. ${String(error)}`);
+    console.warn(`::warning::${message}`);
+    console.warn(error);
+    return { items: previous, refreshed: false };
+  }
+}
+
 async function collectPrices(tags: Tag[]): Promise<PriceStat[]> {
   const allNames = [...new Set(tags.map((t) => t.name))];
   return mapLimit(tags, 3, async (tag) => {
@@ -256,27 +290,36 @@ async function main(): Promise<void> {
   const prevTags = await readJson<Tag[]>(path.join(PUBLIC_DATA, 'tags.json'), []);
   const prevPlaces = await readJson<Place[]>(path.join(PUBLIC_DATA, 'places.json'), []);
 
-  const [tags, places] = await Promise.all([collectTags(prevTags), collectPlaces(prevPlaces.length)]);
-  guard('태그', tags.length, prevTags.length);
+  const previousMeta = await readJson<Partial<Meta>>(path.join(PUBLIC_DATA, 'meta.json'), {});
+  const placesTask = refreshList('설치장소', prevPlaces, () => collectPlaces(prevPlaces.length));
+  const tagResult = await refreshList('태그', prevTags, () => collectTags(prevTags));
+  const tags = tagResult.items;
+  if (!tags.length) throw new Error('시세를 조회할 태그 목록이 없습니다.');
 
-  if (SKIP_IMAGES) reuseLocalImages(tags, prevTags);
-  else await downloadImages(tags);
+  if (tagResult.refreshed) {
+    if (SKIP_IMAGES) reuseLocalImages(tags, prevTags);
+    else await downloadImages(tags);
+  }
 
-  const prices = SKIP_PRICES
-    ? await readJson<PriceStat[]>(path.join(PUBLIC_DATA, 'prices.json'), [])
-    : await collectPrices(tags);
+  const [placeResult, prices] = await Promise.all([
+    placesTask,
+    SKIP_PRICES ? readJson<PriceStat[]>(path.join(PUBLIC_DATA, 'prices.json'), []) : collectPrices(tags),
+  ]);
+  const places = placeResult.items;
 
   const priceMap = new Map(prices.map((p) => [p.no, p]));
   const scores = buildScores(tags, priceMap);
   const priced = scores.filter((s) => s.confidence === 'market').length;
 
+  const updatedAt = new Date().toISOString();
   await Promise.all([
-    write('tags.json', tags),
-    write('places.json', places),
+    tagResult.refreshed && write('tags.json', tags),
+    placeResult.refreshed && write('places.json', places),
     write('prices.json', prices),
     write('scores.json', scores),
     write('meta.json', {
-      updatedAt: new Date().toISOString(),
+      updatedAt,
+      placesUpdatedAt: placeResult.refreshed ? updatedAt : previousMeta.placesUpdatedAt ?? previousMeta.updatedAt ?? '',
       counts: { tags: tags.length, places: places.length, pricedTags: priced },
       source: BASE,
     }),

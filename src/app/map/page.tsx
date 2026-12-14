@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function MapPage() {
   const places = getPlaces();
   const meta = getMeta();
+  const placesUpdatedAt = meta.placesUpdatedAt ?? meta.updatedAt;
   const regions = [...new Set(places.map((place) => place.region))].sort();
 
   return (
@@ -27,7 +28,7 @@ export default function MapPage() {
         <h2 className="text-lg font-bold">지역별 포켓몬 태그스타 매장·주소 목록</h2>
         <p className="text-sm leading-relaxed text-violet-200/60">
           공식 사이트의 설치 매장 안내를 정리했습니다. 게임기 운영 여부와 영업시간은 방문 전 매장에 확인하세요.
-          {meta.updatedAt && <> 데이터 갱신: <time dateTime={meta.updatedAt}>{formatUpdatedAt(meta.updatedAt)}</time>.</>}
+          {placesUpdatedAt && <> 매장 정보 갱신 <time dateTime={placesUpdatedAt}>{formatUpdatedAt(placesUpdatedAt)}</time>.</>}
         </p>
         {regions.map((region) => (
           <details key={region} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
