@@ -36,12 +36,16 @@ const SKIP_IMAGES = args.has('--no-images');
 const notes: string[] = [];
 const startedAt = new Date().toISOString();
 
-async function request(url: string, init?: RequestInit): Promise<Response> {
-  const res = await fetch(url, {
+function fetchResponse(url: string, init?: RequestInit): Promise<Response> {
+  return fetch(url, {
     signal: AbortSignal.timeout(REQUEST_TIMEOUT),
     ...init,
     headers: { 'User-Agent': UA, ...(init?.headers ?? {}) },
   });
+}
+
+async function request(url: string, init?: RequestInit): Promise<Response> {
+  const res = await fetchResponse(url, init);
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   return res;
 }
@@ -56,13 +60,17 @@ async function getOfficialPage<T>(label: string, route: string, parse: (html: st
   for (const [i, { base, wait }] of attempts.entries()) {
     if (wait) await delay(wait);
     try {
-      const response = await request(base + route);
-      const html = await response.text();
+      const response = await fetchResponse(base + route);
+      const body = await response.arrayBuffer();
+      const html = new TextDecoder().decode(body);
       try {
+        if (!response.ok) throw new Error(`${response.status} ${base}${route}`);
         return parse(html);
       } catch (error) {
         const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1].trim().replace(/\s+/g, ' ').slice(0, 100);
         const contentType = response.headers.get('content-type') ?? '형식 미표시';
+        const preview = JSON.stringify(html.slice(0, 300));
+        console.warn(`${label} ${i + 1}/${attempts.length} 응답 ${body.byteLength} bytes, 본문 앞부분: ${preview}`);
         throw new Error(`${(error as Error).message} (HTTP ${response.status}, ${contentType}, 제목: ${title || '없음'})`, {
           cause: error,
         });
