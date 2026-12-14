@@ -41,12 +41,15 @@ let officialContext: BrowserContext | undefined;
 const notes: string[] = [];
 const startedAt = new Date().toISOString();
 
+class AccessDenied extends Error {}
+
 async function request(url: string, init?: RequestInit): Promise<Response> {
   const res = await fetch(url, {
     signal: AbortSignal.timeout(REQUEST_TIMEOUT),
     ...init,
     headers: { 'User-Agent': UA, ...(init?.headers ?? {}) },
   });
+  if (res.status === 403) throw new AccessDenied(`HTTP 403 ${url}`);
   if (!res.ok) throw new Error(`${res.status} ${url}`);
   return res;
 }
@@ -63,28 +66,37 @@ async function readOfficialDocument<T>(url: string, parse: (html: string) => T):
   let result: T | undefined;
   let lastResponse = '목록 문서 응답 없음';
   try {
-    await Promise.all([
+    const [document] = await Promise.all([
       page.waitForResponse(async (response) => {
         if (!response.request().isNavigationRequest() || response.frame() !== page.mainFrame()) return false;
         if (new URL(response.url()).pathname !== pathname) return false;
-        lastResponse = `HTTP ${response.status()} ${pathname}`;
+        const status = `HTTP ${response.status()} ${pathname}`;
+        lastResponse = status;
+        if (response.status() === 403) return true;
         if (!response.ok()) return false;
+        let html: string;
         try {
-          const html = await response.text();
-          const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1].trim().replace(/\s+/g, ' ').slice(0, 100);
-          lastResponse += ` (${html.length}자, 제목: ${title || '없음'})`;
+          html = await response.text();
+        } catch {
+          // 바로 다음 문서로 이동하면 Chromium이 이전 응답 본문을 폐기한다.
+          return false;
+        }
+        try {
           result = parse(html);
           return true;
         } catch (error) {
-          lastResponse += ` — ${String(error)}`;
+          const title = html.match(/<title\b[^>]*>([^<]*)<\/title>/i)?.[1].trim().replace(/\s+/g, ' ').slice(0, 100);
+          lastResponse = `${status} (${html.length}자, 제목: ${title || '없음'}) — ${String(error)}`;
           return false;
         }
       }),
       page.goto(url, { waitUntil: 'commit' }),
     ]);
+    if (document.status() === 403) throw new AccessDenied(`HTTP 403 ${pathname}`);
     if (result === undefined) throw new Error('목록 데이터 없음');
     return result;
   } catch (error) {
+    if (error instanceof AccessDenied) throw error;
     throw new Error(`${lastResponse} — ${String(error)}`, { cause: error });
   } finally {
     await page.close();
@@ -103,6 +115,7 @@ async function getOfficialPage<T>(label: string, route: string, parse: (html: st
     try {
       return await readOfficialDocument(base + route, parse);
     } catch (error) {
+      if (error instanceof AccessDenied) throw error;
       const message = `${label} ${i + 1}/${attempts.length} (${base}${route}): ${String(error)}`;
       notes.push(message);
       if (i === attempts.length - 1) throw new Error(message, { cause: error });
@@ -291,10 +304,11 @@ async function main(): Promise<void> {
   const prevPlaces = await readJson<Place[]>(path.join(PUBLIC_DATA, 'places.json'), []);
 
   const previousMeta = await readJson<Partial<Meta>>(path.join(PUBLIC_DATA, 'meta.json'), {});
-  const placesTask = refreshList('설치장소', prevPlaces, () => collectPlaces(prevPlaces.length));
+  // 같은 브라우저 세션의 첫 페이지 이동이 끝난 뒤 다음 목록을 요청한다.
   const tagResult = await refreshList('태그', prevTags, () => collectTags(prevTags));
   const tags = tagResult.items;
   if (!tags.length) throw new Error('시세를 조회할 태그 목록이 없습니다.');
+  const placesTask = refreshList('설치장소', prevPlaces, () => collectPlaces(prevPlaces.length));
 
   if (tagResult.refreshed) {
     if (SKIP_IMAGES) reuseLocalImages(tags, prevTags);
