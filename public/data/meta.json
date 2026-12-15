@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T09:29:30.251Z",
-  "placesUpdatedAt": "2026-12-14T09:29:30.251Z",
+  "updatedAt": "2026-12-15T15:22:33.017Z",
+  "placesUpdatedAt": "2026-12-15T15:22:33.017Z",
   "counts": {
     "tags": 213,
     "places": 369,
-    "pricedTags": 19,
-    "referenceTags": 24
+    "pricedTags": 21,
+    "referenceTags": 23
   },
   "source": "https://pokemontagstar.co.kr"
 }
