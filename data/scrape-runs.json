@@ -1,5 +1,20 @@
 [
   {
+    "startedAt": "2026-12-27T00:31:19.565Z",
+    "finishedAt": "2026-12-27T00:32:19.653Z",
+    "ok": true,
+    "tags": 213,
+    "places": 371,
+    "pricedTags": 24,
+    "notes": [
+      "stage cate=1 \"스타태그 스타더스트 1탄\" → 73개",
+      "stage cate=4 \"스타태그 스타더스트 2탄\" → 73개",
+      "stage cate=5 \"스타태그 스타더스트 3탄\" → 73개",
+      "place → 371곳",
+      "시세 검색 346건, 이번 관측 147건, 최근 30일 고유 매물 209건"
+    ]
+  },
+  {
     "startedAt": "2026-12-26T01:01:53.135Z",
     "finishedAt": "2026-12-26T01:03:02.086Z",
     "ok": true,
@@ -410,19 +425,6 @@
     "tags": 143,
     "places": 372,
     "pricedTags": 33,
-    "notes": [
-      "place → 372곳",
-      "stage cate=1 \"스타태그 스타더스트 1탄\" → 73개",
-      "stage cate=4 \"스타태그 스타더스트 2탄\" → 73개"
-    ]
-  },
-  {
-    "startedAt": "2026-09-15T02:36:34.472Z",
-    "finishedAt": "2026-09-15T02:36:44.036Z",
-    "ok": true,
-    "tags": 143,
-    "places": 372,
-    "pricedTags": 0,
     "notes": [
       "place → 372곳",
       "stage cate=1 \"스타태그 스타더스트 1탄\" → 73개",
